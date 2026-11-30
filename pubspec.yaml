@@ -1,0 +1,52 @@
+name: guitar_learning
+description: Ứng dụng học và luyện guitar đệm hát trên nền tảng Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Platform-adaptive Flutter back icons also reference this bundled font.
+  cupertino_icons: ^1.0.8
+  # State Management & Routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+
+  # Backend (Auth, PostgreSQL, Storage)
+  supabase_flutter: 2.18.3
+  # Already resolved SDK dependencies, used directly for Auth lifecycle.
+  app_links: 7.2.2
+  shared_preferences: 2.5.6
+  http: 1.6.0
+
+  # Audio Recording & DSP (Guitar Tuner)
+  record: ^7.2.0
+
+  # Audio Playback (Metronome, Hợp âm mẫu, Bài tập tiết tấu)
+  audioplayers: ^6.1.0
+  # Already resolved; handles interruption and audio focus.
+  audio_session: 0.1.25
+
+  # Charts & Analytics
+  fl_chart: ^0.69.0
+
+  # Local Notifications & Scheduling
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+  # Register assets only when the actual files are available.
+  # Never bundle .env or private credentials.
+
+dev_dependencies:
+  # Mock the installed Supabase HTTP transport; no live backend in unit tests.
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0

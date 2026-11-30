@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "primary": "#4F39F6", "primaryHover": "#4338CA", "primaryLight": "#EEF2FF",
+    "accent": "#FF6900", "darkBg": "#312E81", "darkSurface": "#4338CA",
+    "lightBg": "#F9FAFB", "cardBg": "#FFFFFF", "border": "#E5E7EB",
+    "textPrimary": "#101828", "textSecondary": "#4A5565",
+    "easyGreen": "#167447", "mediumOrange": "#925B05", "hardRed": "#B42318",
+    "successBg": "#ECFDF3", "warningBg": "#FFFAEB", "errorBg": "#FEF3F2"
+  },
+  "space": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24, "xxl": 32, "section": 48 },
+  "radius": { "control": 12, "card": 16, "dialog": 24 },
+  "type": { "caption": 12, "body": 14, "label": 16, "title": 20, "heading": 24, "display": 32 },
+  "layout": { "touchTarget": 48, "compact": 600, "wide": 1000, "content": 920 },
+  "elevation": { "card": 0, "dialog": 6 }
+}

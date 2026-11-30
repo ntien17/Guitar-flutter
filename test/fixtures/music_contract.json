@@ -1,0 +1,924 @@
+{
+  "identities": [
+    {
+      "input": "C",
+      "name": "C",
+      "root": 0,
+      "quality": "",
+      "bass": null,
+      "notes": [
+        "C",
+        "E",
+        "G"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7
+      ],
+      "key": "0::"
+    },
+    {
+      "input": "Am",
+      "name": "Am",
+      "root": 9,
+      "quality": "m",
+      "bass": null,
+      "notes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "pitchClasses": [
+        9,
+        0,
+        4
+      ],
+      "key": "9:m:"
+    },
+    {
+      "input": "Bbmaj7",
+      "name": "Bbmaj7",
+      "root": 10,
+      "quality": "maj7",
+      "bass": null,
+      "notes": [
+        "Bb",
+        "D",
+        "F",
+        "A"
+      ],
+      "pitchClasses": [
+        10,
+        2,
+        5,
+        9
+      ],
+      "key": "10:maj7:"
+    },
+    {
+      "input": "A#",
+      "name": "A#",
+      "root": 10,
+      "quality": "",
+      "bass": null,
+      "notes": [
+        "A#",
+        "C##",
+        "E#"
+      ],
+      "pitchClasses": [
+        10,
+        2,
+        5
+      ],
+      "key": "10::"
+    },
+    {
+      "input": "F#m7",
+      "name": "F#m7",
+      "root": 6,
+      "quality": "m7",
+      "bass": null,
+      "notes": [
+        "F#",
+        "A",
+        "C#",
+        "E"
+      ],
+      "pitchClasses": [
+        6,
+        9,
+        1,
+        4
+      ],
+      "key": "6:m7:"
+    },
+    {
+      "input": "Cdim7",
+      "name": "Cdim7",
+      "root": 0,
+      "quality": "dim7",
+      "bass": null,
+      "notes": [
+        "C",
+        "Eb",
+        "Gb",
+        "Bbb"
+      ],
+      "pitchClasses": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "key": "0:dim7:"
+    },
+    {
+      "input": "Caug",
+      "name": "Caug",
+      "root": 0,
+      "quality": "aug",
+      "bass": null,
+      "notes": [
+        "C",
+        "E",
+        "G#"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        8
+      ],
+      "key": "0:aug:"
+    },
+    {
+      "input": "Dsus2",
+      "name": "Dsus2",
+      "root": 2,
+      "quality": "sus2",
+      "bass": null,
+      "notes": [
+        "D",
+        "E",
+        "A"
+      ],
+      "pitchClasses": [
+        2,
+        4,
+        9
+      ],
+      "key": "2:sus2:"
+    },
+    {
+      "input": "Gsus4",
+      "name": "Gsus4",
+      "root": 7,
+      "quality": "sus4",
+      "bass": null,
+      "notes": [
+        "G",
+        "C",
+        "D"
+      ],
+      "pitchClasses": [
+        7,
+        0,
+        2
+      ],
+      "key": "7:sus4:"
+    },
+    {
+      "input": "C/E",
+      "name": "C/E",
+      "root": 0,
+      "quality": "",
+      "bass": 4,
+      "notes": [
+        "C",
+        "E",
+        "G"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7
+      ],
+      "key": "0::4"
+    },
+    {
+      "input": "G/B",
+      "name": "G/B",
+      "root": 7,
+      "quality": "",
+      "bass": 11,
+      "notes": [
+        "G",
+        "B",
+        "D"
+      ],
+      "pitchClasses": [
+        7,
+        11,
+        2
+      ],
+      "key": "7::11"
+    },
+    {
+      "input": "Cb",
+      "name": "Cb",
+      "root": 11,
+      "quality": "",
+      "bass": null,
+      "notes": [
+        "Cb",
+        "Eb",
+        "Gb"
+      ],
+      "pitchClasses": [
+        11,
+        3,
+        6
+      ],
+      "key": "11::"
+    },
+    {
+      "input": "B#",
+      "name": "B#",
+      "root": 0,
+      "quality": "",
+      "bass": null,
+      "notes": [
+        "B#",
+        "D##",
+        "F##"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7
+      ],
+      "key": "0::"
+    },
+    {
+      "input": "C9",
+      "name": "C9",
+      "root": 0,
+      "quality": "9",
+      "bass": null,
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "Bb",
+        "D"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7,
+        10,
+        2
+      ],
+      "key": "0:9:"
+    },
+    {
+      "input": "C6",
+      "name": "C6",
+      "root": 0,
+      "quality": "6",
+      "bass": null,
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "A"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7,
+        9
+      ],
+      "key": "0:6:"
+    },
+    {
+      "input": "Am6",
+      "name": "Am6",
+      "root": 9,
+      "quality": "m6",
+      "bass": null,
+      "notes": [
+        "A",
+        "C",
+        "E",
+        "F#"
+      ],
+      "pitchClasses": [
+        9,
+        0,
+        4,
+        6
+      ],
+      "key": "9:m6:"
+    },
+    {
+      "input": "Cadd9",
+      "name": "Cadd9",
+      "root": 0,
+      "quality": "add9",
+      "bass": null,
+      "notes": [
+        "C",
+        "E",
+        "G",
+        "D"
+      ],
+      "pitchClasses": [
+        0,
+        4,
+        7,
+        2
+      ],
+      "key": "0:add9:"
+    }
+  ],
+  "transposes": [
+    {
+      "name": "C",
+      "by": -2,
+      "result": "A#"
+    },
+    {
+      "name": "C",
+      "by": -1,
+      "result": "B"
+    },
+    {
+      "name": "C",
+      "by": 0,
+      "result": "C"
+    },
+    {
+      "name": "C",
+      "by": 1,
+      "result": "C#"
+    },
+    {
+      "name": "C",
+      "by": 2,
+      "result": "D"
+    },
+    {
+      "name": "C",
+      "by": 12,
+      "result": "C"
+    },
+    {
+      "name": "Am",
+      "by": -2,
+      "result": "Gm"
+    },
+    {
+      "name": "Am",
+      "by": -1,
+      "result": "G#m"
+    },
+    {
+      "name": "Am",
+      "by": 0,
+      "result": "Am"
+    },
+    {
+      "name": "Am",
+      "by": 1,
+      "result": "A#m"
+    },
+    {
+      "name": "Am",
+      "by": 2,
+      "result": "Bm"
+    },
+    {
+      "name": "Am",
+      "by": 12,
+      "result": "Am"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": -2,
+      "result": "Abmaj7"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": -1,
+      "result": "Amaj7"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": 0,
+      "result": "Bbmaj7"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": 1,
+      "result": "Bmaj7"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": 2,
+      "result": "Cmaj7"
+    },
+    {
+      "name": "Bbmaj7",
+      "by": 12,
+      "result": "Bbmaj7"
+    },
+    {
+      "name": "A#",
+      "by": -2,
+      "result": "G#"
+    },
+    {
+      "name": "A#",
+      "by": -1,
+      "result": "A"
+    },
+    {
+      "name": "A#",
+      "by": 0,
+      "result": "A#"
+    },
+    {
+      "name": "A#",
+      "by": 1,
+      "result": "B"
+    },
+    {
+      "name": "A#",
+      "by": 2,
+      "result": "C"
+    },
+    {
+      "name": "A#",
+      "by": 12,
+      "result": "A#"
+    },
+    {
+      "name": "F#m7",
+      "by": -2,
+      "result": "Em7"
+    },
+    {
+      "name": "F#m7",
+      "by": -1,
+      "result": "Fm7"
+    },
+    {
+      "name": "F#m7",
+      "by": 0,
+      "result": "F#m7"
+    },
+    {
+      "name": "F#m7",
+      "by": 1,
+      "result": "Gm7"
+    },
+    {
+      "name": "F#m7",
+      "by": 2,
+      "result": "G#m7"
+    },
+    {
+      "name": "F#m7",
+      "by": 12,
+      "result": "F#m7"
+    },
+    {
+      "name": "Cdim7",
+      "by": -2,
+      "result": "A#dim7"
+    },
+    {
+      "name": "Cdim7",
+      "by": -1,
+      "result": "Bdim7"
+    },
+    {
+      "name": "Cdim7",
+      "by": 0,
+      "result": "Cdim7"
+    },
+    {
+      "name": "Cdim7",
+      "by": 1,
+      "result": "C#dim7"
+    },
+    {
+      "name": "Cdim7",
+      "by": 2,
+      "result": "Ddim7"
+    },
+    {
+      "name": "Cdim7",
+      "by": 12,
+      "result": "Cdim7"
+    },
+    {
+      "name": "Caug",
+      "by": -2,
+      "result": "A#aug"
+    },
+    {
+      "name": "Caug",
+      "by": -1,
+      "result": "Baug"
+    },
+    {
+      "name": "Caug",
+      "by": 0,
+      "result": "Caug"
+    },
+    {
+      "name": "Caug",
+      "by": 1,
+      "result": "C#aug"
+    },
+    {
+      "name": "Caug",
+      "by": 2,
+      "result": "Daug"
+    },
+    {
+      "name": "Caug",
+      "by": 12,
+      "result": "Caug"
+    },
+    {
+      "name": "Dsus2",
+      "by": -2,
+      "result": "Csus2"
+    },
+    {
+      "name": "Dsus2",
+      "by": -1,
+      "result": "C#sus2"
+    },
+    {
+      "name": "Dsus2",
+      "by": 0,
+      "result": "Dsus2"
+    },
+    {
+      "name": "Dsus2",
+      "by": 1,
+      "result": "D#sus2"
+    },
+    {
+      "name": "Dsus2",
+      "by": 2,
+      "result": "Esus2"
+    },
+    {
+      "name": "Dsus2",
+      "by": 12,
+      "result": "Dsus2"
+    },
+    {
+      "name": "Gsus4",
+      "by": -2,
+      "result": "Fsus4"
+    },
+    {
+      "name": "Gsus4",
+      "by": -1,
+      "result": "F#sus4"
+    },
+    {
+      "name": "Gsus4",
+      "by": 0,
+      "result": "Gsus4"
+    },
+    {
+      "name": "Gsus4",
+      "by": 1,
+      "result": "G#sus4"
+    },
+    {
+      "name": "Gsus4",
+      "by": 2,
+      "result": "Asus4"
+    },
+    {
+      "name": "Gsus4",
+      "by": 12,
+      "result": "Gsus4"
+    },
+    {
+      "name": "C/E",
+      "by": -2,
+      "result": "A#/D"
+    },
+    {
+      "name": "C/E",
+      "by": -1,
+      "result": "B/D#"
+    },
+    {
+      "name": "C/E",
+      "by": 0,
+      "result": "C/E"
+    },
+    {
+      "name": "C/E",
+      "by": 1,
+      "result": "C#/F"
+    },
+    {
+      "name": "C/E",
+      "by": 2,
+      "result": "D/F#"
+    },
+    {
+      "name": "C/E",
+      "by": 12,
+      "result": "C/E"
+    },
+    {
+      "name": "G/B",
+      "by": -2,
+      "result": "F/A"
+    },
+    {
+      "name": "G/B",
+      "by": -1,
+      "result": "F#/A#"
+    },
+    {
+      "name": "G/B",
+      "by": 0,
+      "result": "G/B"
+    },
+    {
+      "name": "G/B",
+      "by": 1,
+      "result": "G#/C"
+    },
+    {
+      "name": "G/B",
+      "by": 2,
+      "result": "A/C#"
+    },
+    {
+      "name": "G/B",
+      "by": 12,
+      "result": "G/B"
+    },
+    {
+      "name": "Cb",
+      "by": -2,
+      "result": "A"
+    },
+    {
+      "name": "Cb",
+      "by": -1,
+      "result": "Bb"
+    },
+    {
+      "name": "Cb",
+      "by": 0,
+      "result": "Cb"
+    },
+    {
+      "name": "Cb",
+      "by": 1,
+      "result": "C"
+    },
+    {
+      "name": "Cb",
+      "by": 2,
+      "result": "Db"
+    },
+    {
+      "name": "Cb",
+      "by": 12,
+      "result": "Cb"
+    },
+    {
+      "name": "B#",
+      "by": -2,
+      "result": "A#"
+    },
+    {
+      "name": "B#",
+      "by": -1,
+      "result": "B"
+    },
+    {
+      "name": "B#",
+      "by": 0,
+      "result": "B#"
+    },
+    {
+      "name": "B#",
+      "by": 1,
+      "result": "C#"
+    },
+    {
+      "name": "B#",
+      "by": 2,
+      "result": "D"
+    },
+    {
+      "name": "B#",
+      "by": 12,
+      "result": "B#"
+    },
+    {
+      "name": "C9",
+      "by": -2,
+      "result": "A#9"
+    },
+    {
+      "name": "C9",
+      "by": -1,
+      "result": "B9"
+    },
+    {
+      "name": "C9",
+      "by": 0,
+      "result": "C9"
+    },
+    {
+      "name": "C9",
+      "by": 1,
+      "result": "C#9"
+    },
+    {
+      "name": "C9",
+      "by": 2,
+      "result": "D9"
+    },
+    {
+      "name": "C9",
+      "by": 12,
+      "result": "C9"
+    },
+    {
+      "name": "C6",
+      "by": -2,
+      "result": "A#6"
+    },
+    {
+      "name": "C6",
+      "by": -1,
+      "result": "B6"
+    },
+    {
+      "name": "C6",
+      "by": 0,
+      "result": "C6"
+    },
+    {
+      "name": "C6",
+      "by": 1,
+      "result": "C#6"
+    },
+    {
+      "name": "C6",
+      "by": 2,
+      "result": "D6"
+    },
+    {
+      "name": "C6",
+      "by": 12,
+      "result": "C6"
+    },
+    {
+      "name": "Am6",
+      "by": -2,
+      "result": "Gm6"
+    },
+    {
+      "name": "Am6",
+      "by": -1,
+      "result": "G#m6"
+    },
+    {
+      "name": "Am6",
+      "by": 0,
+      "result": "Am6"
+    },
+    {
+      "name": "Am6",
+      "by": 1,
+      "result": "A#m6"
+    },
+    {
+      "name": "Am6",
+      "by": 2,
+      "result": "Bm6"
+    },
+    {
+      "name": "Am6",
+      "by": 12,
+      "result": "Am6"
+    },
+    {
+      "name": "Cadd9",
+      "by": -2,
+      "result": "A#add9"
+    },
+    {
+      "name": "Cadd9",
+      "by": -1,
+      "result": "Badd9"
+    },
+    {
+      "name": "Cadd9",
+      "by": 0,
+      "result": "Cadd9"
+    },
+    {
+      "name": "Cadd9",
+      "by": 1,
+      "result": "C#add9"
+    },
+    {
+      "name": "Cadd9",
+      "by": 2,
+      "result": "Dadd9"
+    },
+    {
+      "name": "Cadd9",
+      "by": 12,
+      "result": "Cadd9"
+    }
+  ],
+  "source": "[Verse 1]\r\n[Am] Hôm nay tôi học đàn  [C/E] ngân vang.\n[Bb] ♫ [A#] [Không rõ]\n",
+  "document": {
+    "lines": [
+      {
+        "kind": "section",
+        "tokens": [
+          {
+            "type": "text",
+            "value": "[Verse 1]",
+            "offset": 0
+          }
+        ],
+        "ending": "\r\n"
+      },
+      {
+        "kind": "line",
+        "tokens": [
+          {
+            "type": "chord",
+            "value": "Am",
+            "offset": 11
+          },
+          {
+            "type": "text",
+            "value": " Hôm nay tôi học đàn  ",
+            "offset": 15
+          },
+          {
+            "type": "chord",
+            "value": "C/E",
+            "offset": 37
+          },
+          {
+            "type": "text",
+            "value": " ngân vang.",
+            "offset": 42
+          }
+        ],
+        "ending": "\n"
+      },
+      {
+        "kind": "line",
+        "tokens": [
+          {
+            "type": "chord",
+            "value": "Bb",
+            "offset": 54
+          },
+          {
+            "type": "text",
+            "value": " ♫ ",
+            "offset": 58
+          },
+          {
+            "type": "chord",
+            "value": "A#",
+            "offset": 61
+          },
+          {
+            "type": "text",
+            "value": " ",
+            "offset": 65
+          },
+          {
+            "type": "text",
+            "value": "[Không rõ]",
+            "offset": 66
+          }
+        ],
+        "ending": "\n"
+      }
+    ],
+    "chords": [
+      "Am",
+      "C/E",
+      "Bb"
+    ],
+    "errors": [
+      {
+        "line": 3,
+        "column": 13,
+        "offset": 66,
+        "value": "Không rõ"
+      }
+    ]
+  }
+}

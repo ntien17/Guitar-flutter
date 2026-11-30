@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Flutter Development (Edge + root .env)",
+    "request": "launch",
+    "type": "dart",
+    "program": "lib/main.dart",
+    "deviceId": "edge",
+    "preLaunchTask": "Prepare Flutter Development public config",
+    "toolArgs": ["--web-port", "8080", "--web-hostname", "localhost", "--no-web-resources-cdn", "--dart-define-from-file=.dart_tool/flutter_dev.public.json"]
+  }]
+}

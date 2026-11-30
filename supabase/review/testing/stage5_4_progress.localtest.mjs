@@ -1,0 +1,168 @@
+// Disposable PG17 RAM fixture. Never loads .env or connects to Supabase.
+import {createRequire} from 'node:module';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {readFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {verifyLegacyServices} from './stage5_4_legacy.fixture.mjs';
+const require=createRequire(join(tmpdir(),'guitar-stage3-pg17','package.json'));
+const {PGlite}=require('@electric-sql/pglite');
+const db=new PGlite();
+const uid='00000000-0000-4000-8000-000000000001', other='00000000-0000-4000-8000-000000000002', blocked='00000000-0000-4000-8000-000000000003';
+const lid='55555555-5555-4555-8555-555555555555';
+const proposal=await readFile(new URL('../stage5_4_learning_progress.proposed.sql',import.meta.url),'utf8');
+const payload=proposal.slice(proposal.indexOf('-- Existing tables,')).replace(/ROLLBACK;\s*$/,'');
+const doc=JSON.parse(await readFile(new URL('../../../test/fixtures/lesson_content.v1.json',import.meta.url),'utf8'));
+let n=0; const pass=name=>{n++; console.log('PASS',name);};
+let failed=false;
+const call=async(action,p={},user=uid)=>(await db.query('SELECT public.stage54_progress($1,$2,$3::jsonb) AS r',[user,action,JSON.stringify(p)])).rows[0].r;
+let i=1; const uuid=()=>`77777777-7777-4777-8777-${String(i++).padStart(12,'0')}`;
+async function denied(fn,code){await db.exec('SAVEPOINT expected_failure');try{await assert.rejects(fn,e=>e.code===code);}finally{await db.exec('ROLLBACK TO SAVEPOINT expected_failure; RELEASE SAVEPOINT expected_failure');}}
+try {
+  await db.exec(`CREATE ROLE anon; CREATE ROLE authenticated; CREATE ROLE service_role BYPASSRLS;
+    CREATE SCHEMA auth; CREATE TABLE auth.users(id uuid PRIMARY KEY);
+    CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$ SELECT nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$;
+    GRANT USAGE ON SCHEMA auth TO authenticated;
+    CREATE TABLE user_access(user_id uuid PRIMARY KEY,role text,status text);
+    INSERT INTO auth.users VALUES('${uid}'),('${other}'),('${blocked}');
+    INSERT INTO user_access VALUES('${uid}','user','active'),('${other}','user','active'),('${blocked}','user','blocked');
+    GRANT SELECT ON user_access TO authenticated;
+    CREATE TABLE lessons(id uuid PRIMARY KEY,title text,topic text DEFAULT 'chords',level text DEFAULT 'basic',
+      duration_minutes integer DEFAULT 15,order_index integer DEFAULT 0,thumbnail_url text,video_url text,
+      content_markdown text DEFAULT '## Step one\nPractice C.\n\n## Step two\nPractice G.',is_locked_by_default boolean DEFAULT false,
+      created_at timestamptz DEFAULT now(),description text DEFAULT '',status text,cover_media_id uuid,content jsonb);
+    CREATE TABLE chords(id uuid PRIMARY KEY,name text,positions integer[],fingers integer[],base_fret integer,level text);
+    INSERT INTO chords VALUES('11111111-1111-4111-8111-111111111111','C','{-1,3,2,0,1,0}','{0,3,2,0,1,0}',1,'basic'),
+      ('22222222-2222-4222-8222-222222222222','G','{3,2,0,0,0,3}','{2,1,0,0,0,3}',1,'basic');
+    GRANT SELECT ON lessons,chords TO authenticated;
+    CREATE TABLE profiles(id uuid PRIMARY KEY REFERENCES auth.users(id));
+    INSERT INTO profiles SELECT id FROM auth.users;
+    CREATE TABLE user_lesson_progress(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),user_id uuid REFERENCES profiles(id) ON DELETE CASCADE,
+      lesson_id uuid REFERENCES lessons(id) ON DELETE CASCADE,is_completed boolean DEFAULT false,
+      last_position_seconds integer DEFAULT 0,completed_at timestamptz,UNIQUE(user_id,lesson_id));
+    CREATE TABLE practice_sessions(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),user_id uuid REFERENCES profiles(id) ON DELETE CASCADE,
+      exercise_type text NOT NULL,duration_seconds integer NOT NULL,success_count integer DEFAULT 0,total_attempts integer DEFAULT 10,
+      score_percent integer DEFAULT 0,notes text,practiced_at timestamptz DEFAULT now());
+    ALTER TABLE user_lesson_progress ENABLE ROW LEVEL SECURITY; ALTER TABLE practice_sessions ENABLE ROW LEVEL SECURITY;
+    CREATE POLICY owner_progress ON user_lesson_progress FOR ALL TO authenticated USING(auth.uid()=user_id) WITH CHECK(auth.uid()=user_id);
+    CREATE POLICY owner_practice ON practice_sessions FOR ALL TO authenticated USING(auth.uid()=user_id) WITH CHECK(auth.uid()=user_id);
+    GRANT ALL ON user_lesson_progress,practice_sessions TO authenticated,anon,service_role;
+  `);
+  await db.query("INSERT INTO lessons(id,title,status,content) VALUES($1,'Fixture','published',$2::jsonb)",[lid,JSON.stringify(doc)]);
+  await db.query('INSERT INTO user_lesson_progress(user_id,lesson_id,is_completed,last_position_seconds) VALUES($1,$2,true,37)',[blocked,lid]);
+  await db.query("INSERT INTO practice_sessions(user_id,exercise_type,duration_seconds,success_count,total_attempts,score_percent,notes) VALUES($1,'free',0,2,5,40,'Existing legacy row')",[blocked]);
+  const originalProgress=(await db.query('SELECT * FROM user_lesson_progress')).rows[0];
+  const originalPractice=(await db.query('SELECT * FROM practice_sessions')).rows[0];
+  await assert.rejects(db.exec(proposal),e=>e.message.includes('requires separate approval'));
+  await db.exec('ROLLBACK'); pass('approval gate remains closed');
+  const readonly=await readFile(new URL('../stage5_4_progress.readonly.sql',import.meta.url),'utf8');
+  const before=(await db.query(readonly)).rows[0].stage54_progress_metadata;
+  assert.equal(before.compatibility_targets.current_step_present,false);
+  assert.equal(before.compatibility_targets.practice_config_present,false);
+  assert.equal(before.compatibility_targets.active_practice_index_present,false);
+  assert.equal(before.active_practice_duplicates.status,'PASS');
+  assert.equal(before.tables_rls.length,2); assert.ok(before.effective_column_privileges.length>0);
+  pass('expanded SELECT-only preflight executes against actual missing-column/index baseline');
+  await db.exec('BEGIN');
+  await db.query("INSERT INTO practice_sessions(user_id,exercise_type,duration_seconds) VALUES($1,'free',0),($1,'free',0)",[uid]);
+  const dupReport=(await db.query(readonly)).rows[0].stage54_progress_metadata;
+  assert.equal(dupReport.active_practice_duplicates.status,'FAIL');
+  assert.equal(dupReport.active_practice_duplicates.conflicting_users,1);
+  await assert.rejects(db.exec(payload),e=>e.message.includes('Duplicate active-practice candidates'));
+  await db.exec('ROLLBACK');
+  assert.equal((await db.query('SELECT count(*)::int n FROM practice_sessions')).rows[0].n,1);
+  pass('duplicate zero-duration owners block migration before DDL/index; no rows are repaired');
+  await db.exec('BEGIN;'+payload); pass('DDL and PLpgSQL compile on PG17');
+  const after=(await db.query(readonly)).rows[0].stage54_progress_metadata;
+  const step=after.columns.find(c=>c.table==='user_lesson_progress' && c.column==='current_step');
+  const config=after.columns.find(c=>c.table==='practice_sessions' && c.column==='practice_config');
+  assert.deepEqual([step.type,step.nullable,step.default],['integer',false,'0']);
+  assert.deepEqual([config.type,config.nullable,config.default],['jsonb',true,null]);
+  assert.ok(after.indexes.find(i=>i.name==='mvp_one_active_practice' && i.unique && i.valid && i.predicate.includes('completed_at IS NULL')));
+  pass('migration itself installs exact legacy columns/defaults/nullability and guarded unique index');
+  const preservedProgress=(await db.query('SELECT * FROM user_lesson_progress WHERE id=$1',[originalProgress.id])).rows[0];
+  const preservedPractice=(await db.query('SELECT * FROM practice_sessions WHERE id=$1',[originalPractice.id])).rows[0];
+  for(const [key,value] of Object.entries(originalProgress)) assert.deepEqual(preservedProgress[key],value);
+  for(const [key,value] of Object.entries(originalPractice)) assert.deepEqual(preservedPractice[key],value);
+  assert.equal(preservedProgress.current_step,0); assert.equal(preservedPractice.practice_config,null);
+  pass('existing progress fields, completion and zero-duration practice row are preserved without data repair');
+  await denied(async()=>{await db.exec('SET ROLE authenticated');await db.query("UPDATE user_lesson_progress SET current_step=9 WHERE user_id=$1",[uid]);},'42501');
+  await db.exec('RESET ROLE');
+  assert.equal((await db.query("SELECT has_table_privilege('service_role','practice_sessions','DELETE') AS allowed")).rows[0].allowed,true);
+  pass('observed existing service grants remain intact; clients cannot write compatibility columns');
+  await db.exec('SAVEPOINT injected_acl; CREATE ROLE fixture_writer; GRANT UPDATE(current_step) ON user_lesson_progress TO fixture_writer; GRANT fixture_writer TO authenticated');
+  const leak=(await db.query(readonly)).rows[0].stage54_progress_metadata;
+  assert.ok(leak.effective_column_privileges.some(p=>p.role==='authenticated' && p.table==='user_lesson_progress' && p.column==='current_step' && p.privilege==='UPDATE' && p.effective));
+  await denied(()=>db.exec(proposal.slice(proposal.indexOf('DO $post$')).replace(/ROLLBACK;\s*$/,'')),'P0001');
+  await db.exec('ROLLBACK TO SAVEPOINT injected_acl; RELEASE SAVEPOINT injected_acl');
+  pass('preflight reports inherited column write grants and postcondition rejects effective privilege leaks');
+  const first={operation_id:uuid(),lesson_id:lid,completed_block_ids:[doc.blocks[0].id],elapsed_ms:1000};
+  let saved=await call('save_lesson',first); assert.equal(saved.credited_ms,0);
+  assert.deepEqual(saved.completed_block_ids,first.completed_block_ids); pass('offline block completion persists with zero unverified time');
+  const snapshot=await call('save_lesson',first); assert.deepEqual(snapshot,saved); pass('same UUID and payload are idempotent');
+  await denied(()=>call('save_lesson',{...first,elapsed_ms:1001}),'23505');
+  await denied(()=>call('save_lesson',first,other),'23505'); pass('UUID payload and owner conflicts rejected');
+  const next={...first,operation_id:uuid(),completed_block_ids:doc.blocks.map(b=>b.id),elapsed_ms:1000};
+  await call('clock',{operation_id:next.operation_id,kind:'lesson',lesson_id:lid});
+  // Adjust only fixture clock, never a hosted clock, to avoid blocking sleeps.
+  await db.query("UPDATE learning_sync_operations SET started_at=clock_timestamp()-interval '2 seconds' WHERE id=$1",[next.operation_id]);
+  saved=await call('save_lesson',next); assert.equal(saved.credited_ms,1000); assert.equal(saved.is_completed,true);
+  await call('save_lesson',{...first,operation_id:uuid(),elapsed_ms:0});
+  const latest=(await call('lesson',{lesson_id:lid}))[0]; assert.equal(latest.is_completed,true); assert.equal(latest.total_learning_ms,1000);
+  pass('server-capped active time and stale completion merge never regress or double count');
+  await denied(()=>call('save_lesson',{...first,operation_id:uuid(),completed_block_ids:['foreign']}),'22023');
+  await denied(()=>call('summary',{},blocked),'P5403');
+  assert.deepEqual(await call('lessons',{},other),[]); pass('foreign blocks, blocked accounts and cross-user reads denied');
+  const practice={operation_id:uuid(),lesson_id:lid,practice_block_id:doc.blocks[4].id,chord_sequence:['C','G'],bpm:120,beats_per_chord:4,
+    elapsed_ms:10000,expected_changes:5,successful_changes:3,missed_changes:2,confirmation:'manual'};
+  await call('save_practice',practice); await call('save_practice',practice);
+  await call('save_practice',{...practice,operation_id:uuid()});
+  assert.equal((await call('practice')).length,2); pass('manual practice UUID retry and multiple offline sessions preserve single-active compatibility');
+  await denied(()=>call('save_practice',{...practice,operation_id:uuid(),missed_changes:9}),'22023');
+  await denied(()=>call('save_practice',{...practice,operation_id:uuid(),practice_block_id:doc.blocks[0].id}),'22023'); pass('inconsistent counts and non-practice block rejected');
+  const summary=await call('summary'); assert.equal(summary.completed_lessons,1); assert.equal(summary.total_learning_ms,1000); assert.equal(summary.practice_sessions,2);
+  const days=await call('daily',{days:7}); assert.equal(days.length,7); assert.equal(days.reduce((n,d)=>n+d.total_learning_ms,0),1000);
+  pass('summary and zero-filled UTC daily stats derive only persisted data');
+  const clock1=uuid(),clock2=uuid();
+  await call('clock',{operation_id:clock1,kind:'lesson',lesson_id:lid},other);
+  await db.query("UPDATE learning_sync_operations SET started_at=clock_timestamp()-interval '10 seconds' WHERE id=$1",[clock1]);
+  await call('clock',{operation_id:clock2,kind:'lesson',lesson_id:lid},other);
+  assert.ok((await db.query('SELECT clock_closed_at FROM learning_sync_operations WHERE id=$1',[clock1])).rows[0].clock_closed_at);
+  await db.query("UPDATE learning_sync_operations SET clock_closed_at=started_at+interval '1 second' WHERE id=$1",[clock1]);
+  const capped=await call('save_lesson',{...first,operation_id:clock1,elapsed_ms:9000},other);
+  assert.equal(capped.credited_ms,1000); pass('starting another device clock closes the old lane and prevents overlapping time credit');
+  const free={...practice,operation_id:uuid(),lesson_id:null,practice_block_id:null,bpm:null,beats_per_chord:null,expected_changes:3,successful_changes:3,missed_changes:0};
+  const freeSaved=await call('save_practice',free,other);assert.equal(freeSaved.confirmation,'manual');assert.equal(freeSaved.bpm,null);
+  pass('free manual practice persists without invented BPM or recognition score');
+  assert.deepEqual(await call('save_practice',free,other),freeSaved);
+  const clockedFree={...free,operation_id:uuid()};
+  await call('clock',{operation_id:clockedFree.operation_id,kind:'practice',lesson_id:null},other);
+  await db.query("UPDATE learning_sync_operations SET started_at=clock_timestamp()-interval '20 seconds' WHERE id=$1",[clockedFree.operation_id]);
+  const clockedSaved=await call('save_practice',clockedFree,other);
+  assert.equal(clockedSaved.credited_ms,clockedFree.elapsed_ms);
+  assert.deepEqual(await call('save_practice',clockedFree,other),clockedSaved);
+  pass('first offline free practice, pending practice clock and finalized UUID retries persist exactly once');
+  await verifyLegacyServices(db,uid,lid);
+  pass('compiled legacy MVP and Stage5.4 services share PG17 data, preserve completion/config and retry safely');
+  await db.exec(`SET ROLE authenticated; SELECT set_config('request.jwt.claim.sub','${other}',false)`);
+  assert.ok((await db.query('SELECT * FROM user_lesson_progress')).rows.every(r=>r.user_id===other));
+  await db.exec('RESET ROLE');
+  await denied(async()=>{await db.exec('SET ROLE authenticated');await db.query('SELECT stage54_progress($1,$2,$3)',[uid,'summary',{}]);},'42501');
+  await db.exec('RESET ROLE'); pass('direct client RPC cannot spoof user and RLS hides other accounts');
+  await db.exec(`SET ROLE authenticated; SELECT set_config('request.jwt.claim.sub','${blocked}',false)`);
+  assert.equal((await db.query('SELECT * FROM user_lesson_progress')).rows.length,0);
+  await db.exec('RESET ROLE'); pass('blocked owner is denied even through direct Data API table SELECT');
+  await db.exec('ROLLBACK');
+  assert.equal((await db.query("SELECT to_regclass('learning_sync_operations') AS r")).rows[0].r,null);
+  assert.deepEqual((await db.query('SELECT * FROM user_lesson_progress')).rows,[originalProgress]);
+  assert.deepEqual((await db.query('SELECT * FROM practice_sessions')).rows,[originalPractice]);
+  pass('full fixture rollback restores original schema/data');
+  const rolledBack=(await db.query(readonly)).rows[0].stage54_progress_metadata;
+  assert.equal(rolledBack.compatibility_targets.current_step_present,false);
+  assert.equal(rolledBack.compatibility_targets.practice_config_present,false);
+  assert.equal(rolledBack.compatibility_targets.active_practice_index_present,false);
+  pass('rollback removes compatibility additions and restores the exact original missing-column/index state');
+  console.log(`${n}/${n} PASS; local PG17 only, no Supabase connection`);
+} catch(e) { console.error({message:e.message,code:e.code,detail:e.detail,where:e.where,position:e.position}); failed=true; }
+finally {await db.close();}
+if(failed) process.exitCode=1;

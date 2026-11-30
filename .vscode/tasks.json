@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Prepare Flutter Development public config",
+    "type": "process",
+    "command": "dart",
+    "args": ["tool/flutter_dev_config.dart"],
+    "options": {"cwd": "${workspaceFolder}"},
+    "problemMatcher": []
+  }]
+}

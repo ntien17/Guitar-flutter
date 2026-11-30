@@ -1,0 +1,315 @@
+{
+  "project": "tegpwgotenoqisbwigqv",
+  "captured_at": "2026-11-16T10:50:14.827Z",
+  "method": "GET_ONLY",
+  "sql_catalog_verified": false,
+  "schema": {
+    "columns": [
+      "id",
+      "name",
+      "level",
+      "positions",
+      "fingers",
+      "base_fret",
+      "audio_url",
+      "image_url",
+      "alternative_chords"
+    ],
+    "voicings": {
+      "http": 404,
+      "code": "PGRST205",
+      "count": null
+    },
+    "aliases": {
+      "http": 404,
+      "code": "PGRST205",
+      "count": null
+    },
+    "rpc_exposed": false
+  },
+  "chords": [
+    {
+      "row": {
+        "id": "1259fda6-bf57-4bee-b9cb-4d905d853997",
+        "name": "Em",
+        "level": "basic",
+        "positions": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          2,
+          3,
+          0,
+          0,
+          0
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "4:m:",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "E",
+          "B",
+          "E",
+          "G",
+          "B",
+          "E"
+        ]
+      },
+      "sha256": "dd5274f8628d52d4962d664f4c9215fb2b3b9f0662c78a718e20d4bcd2ac4986"
+    },
+    {
+      "row": {
+        "id": "25fb0de6-f6e7-4a98-8984-ca18fb0ca43f",
+        "name": "Am",
+        "level": "basic",
+        "positions": [
+          -1,
+          0,
+          2,
+          2,
+          1,
+          0
+        ],
+        "fingers": [
+          0,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "9:m:",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "A",
+          "E",
+          "A",
+          "C",
+          "E"
+        ]
+      },
+      "sha256": "48b8015447f0a8a4d20321f4ddb11717aff5070494d0d193a1fac0dc5fc0c6db"
+    },
+    {
+      "row": {
+        "id": "27385355-a594-465e-b095-ac11d2e327ca",
+        "name": "C",
+        "level": "basic",
+        "positions": [
+          -1,
+          3,
+          2,
+          0,
+          1,
+          0
+        ],
+        "fingers": [
+          0,
+          3,
+          2,
+          0,
+          1,
+          0
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "0::",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "C",
+          "E",
+          "G",
+          "C",
+          "E"
+        ]
+      },
+      "sha256": "20ea8db515b3c50024e059d8871f9ce62d01e6e9fe12b69ed4ef88aefe87e13a"
+    },
+    {
+      "row": {
+        "id": "2905b7fa-b148-48dc-a011-189b32909787",
+        "name": "G/B",
+        "level": "basic",
+        "positions": [
+          -1,
+          2,
+          0,
+          0,
+          0,
+          3
+        ],
+        "fingers": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          4
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "7::11",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "B",
+          "D",
+          "G",
+          "B",
+          "G"
+        ]
+      },
+      "sha256": "064112fec49a3c9d317e5681e37eaabde4bd0f81a2257a5e4b231949bd4f96e8"
+    },
+    {
+      "row": {
+        "id": "46914d20-21a5-4c1f-a2b9-e1f2ff322ce5",
+        "name": "F",
+        "level": "advanced",
+        "positions": [
+          1,
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "fingers": [
+          1,
+          3,
+          4,
+          2,
+          1,
+          1
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "5::",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "F",
+          "C",
+          "F",
+          "A",
+          "C",
+          "F"
+        ]
+      },
+      "sha256": "7866943cf4b056547d977034698e207165c0918a7b17a41a5a93cc772bb7f9fd"
+    },
+    {
+      "row": {
+        "id": "978f3afd-d5b0-496c-9ea4-d8bb50312fd7",
+        "name": "G",
+        "level": "basic",
+        "positions": [
+          3,
+          2,
+          0,
+          0,
+          0,
+          3
+        ],
+        "fingers": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "7::",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "G",
+          "B",
+          "D",
+          "G",
+          "B",
+          "G"
+        ]
+      },
+      "sha256": "6e1889d0211bba68754f1923fecb266ccf8fb3ba7d910d560374f26744881a7f"
+    },
+    {
+      "row": {
+        "id": "9c7a54c1-7875-48d0-bbe6-3165d614b7ca",
+        "name": "D",
+        "level": "basic",
+        "positions": [
+          -1,
+          -1,
+          0,
+          2,
+          3,
+          2
+        ],
+        "fingers": [
+          0,
+          0,
+          0,
+          1,
+          3,
+          2
+        ],
+        "base_fret": 1,
+        "audio_url": null,
+        "image_url": null,
+        "alternative_chords": []
+      },
+      "identity_key": "2::",
+      "default_validation": {
+        "valid": true,
+        "errors": [],
+        "notes": [
+          "D",
+          "A",
+          "D",
+          "F#"
+        ]
+      },
+      "sha256": "7e345fce86811b2710713cc01335e5328d84e7888ffa3b8ac5921df7a82a09b1"
+    }
+  ],
+  "rows_sha256": "95e577fced02415da5a124aa86a95222a73d995f24961c7cf1e70ee071435994"
+}

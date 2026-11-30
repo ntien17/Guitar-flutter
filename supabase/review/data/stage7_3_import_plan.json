@@ -1,0 +1,1317 @@
+{
+  "mode": "PLAN_ONLY_NOT_EXECUTABLE",
+  "hosted_preflight": "BLOCKED_SQL_CATALOG_NOT_VERIFIED",
+  "writes_authorized": false,
+  "existing_chords_to_preserve": [
+    {
+      "id": "1259fda6-bf57-4bee-b9cb-4d905d853997",
+      "name": "Em",
+      "sha256": "dd5274f8628d52d4962d664f4c9215fb2b3b9f0662c78a718e20d4bcd2ac4986"
+    },
+    {
+      "id": "25fb0de6-f6e7-4a98-8984-ca18fb0ca43f",
+      "name": "Am",
+      "sha256": "48b8015447f0a8a4d20321f4ddb11717aff5070494d0d193a1fac0dc5fc0c6db"
+    },
+    {
+      "id": "27385355-a594-465e-b095-ac11d2e327ca",
+      "name": "C",
+      "sha256": "20ea8db515b3c50024e059d8871f9ce62d01e6e9fe12b69ed4ef88aefe87e13a"
+    },
+    {
+      "id": "2905b7fa-b148-48dc-a011-189b32909787",
+      "name": "G/B",
+      "sha256": "064112fec49a3c9d317e5681e37eaabde4bd0f81a2257a5e4b231949bd4f96e8"
+    },
+    {
+      "id": "46914d20-21a5-4c1f-a2b9-e1f2ff322ce5",
+      "name": "F",
+      "sha256": "7866943cf4b056547d977034698e207165c0918a7b17a41a5a93cc772bb7f9fd"
+    },
+    {
+      "id": "978f3afd-d5b0-496c-9ea4-d8bb50312fd7",
+      "name": "G",
+      "sha256": "6e1889d0211bba68754f1923fecb266ccf8fb3ba7d910d560374f26744881a7f"
+    },
+    {
+      "id": "9c7a54c1-7875-48d0-bbe6-3165d614b7ca",
+      "name": "D",
+      "sha256": "7e345fce86811b2710713cc01335e5328d84e7888ffa3b8ac5921df7a82a09b1"
+    }
+  ],
+  "approved_voicings": 0,
+  "eligible_new_identities": 0,
+  "reused_identities": 6,
+  "deferred_new_identities": 174,
+  "expected_total_if_all_180_identities_later_approved": 181,
+  "identity_plan": [
+    {
+      "identity": "C5",
+      "key": "0:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C6",
+      "key": "0:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C7",
+      "key": "0:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C9",
+      "key": "0:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C",
+      "key": "0::",
+      "existing_id": "27385355-a594-465e-b095-ac11d2e327ca",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cm",
+      "key": "0:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cmaj7",
+      "key": "0:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cm7",
+      "key": "0:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cdim",
+      "key": "0:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cdim7",
+      "key": "0:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Caug",
+      "key": "0:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Csus2",
+      "key": "0:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Csus4",
+      "key": "0:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cm6",
+      "key": "0:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Cadd9",
+      "key": "0:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#5",
+      "key": "1:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#6",
+      "key": "1:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#7",
+      "key": "1:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#9",
+      "key": "1:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#",
+      "key": "1::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#m",
+      "key": "1:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#maj7",
+      "key": "1:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#m7",
+      "key": "1:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#dim",
+      "key": "1:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#dim7",
+      "key": "1:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#aug",
+      "key": "1:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#sus2",
+      "key": "1:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#sus4",
+      "key": "1:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#m6",
+      "key": "1:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "C#add9",
+      "key": "1:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D5",
+      "key": "2:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D6",
+      "key": "2:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D7",
+      "key": "2:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D9",
+      "key": "2:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D",
+      "key": "2::",
+      "existing_id": "9c7a54c1-7875-48d0-bbe6-3165d614b7ca",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dm",
+      "key": "2:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dmaj7",
+      "key": "2:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dm7",
+      "key": "2:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Ddim",
+      "key": "2:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Ddim7",
+      "key": "2:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Daug",
+      "key": "2:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dsus2",
+      "key": "2:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dsus4",
+      "key": "2:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dm6",
+      "key": "2:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Dadd9",
+      "key": "2:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#5",
+      "key": "3:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#6",
+      "key": "3:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#7",
+      "key": "3:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#9",
+      "key": "3:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#",
+      "key": "3::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#m",
+      "key": "3:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#maj7",
+      "key": "3:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#m7",
+      "key": "3:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#dim",
+      "key": "3:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#dim7",
+      "key": "3:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#aug",
+      "key": "3:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#sus2",
+      "key": "3:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#sus4",
+      "key": "3:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#m6",
+      "key": "3:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "D#add9",
+      "key": "3:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "E5",
+      "key": "4:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "E6",
+      "key": "4:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "E7",
+      "key": "4:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "E9",
+      "key": "4:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "E",
+      "key": "4::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Em",
+      "key": "4:m:",
+      "existing_id": "1259fda6-bf57-4bee-b9cb-4d905d853997",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Emaj7",
+      "key": "4:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Em7",
+      "key": "4:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Edim",
+      "key": "4:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Edim7",
+      "key": "4:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Eaug",
+      "key": "4:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Esus2",
+      "key": "4:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Esus4",
+      "key": "4:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Em6",
+      "key": "4:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Eadd9",
+      "key": "4:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F5",
+      "key": "5:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F6",
+      "key": "5:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F7",
+      "key": "5:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F9",
+      "key": "5:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F",
+      "key": "5::",
+      "existing_id": "46914d20-21a5-4c1f-a2b9-e1f2ff322ce5",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fm",
+      "key": "5:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fmaj7",
+      "key": "5:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fm7",
+      "key": "5:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fdim",
+      "key": "5:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fdim7",
+      "key": "5:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Faug",
+      "key": "5:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fsus2",
+      "key": "5:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fsus4",
+      "key": "5:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fm6",
+      "key": "5:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Fadd9",
+      "key": "5:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#5",
+      "key": "6:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#6",
+      "key": "6:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#7",
+      "key": "6:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#9",
+      "key": "6:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#",
+      "key": "6::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#m",
+      "key": "6:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#maj7",
+      "key": "6:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#m7",
+      "key": "6:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#dim",
+      "key": "6:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#dim7",
+      "key": "6:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#aug",
+      "key": "6:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#sus2",
+      "key": "6:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#sus4",
+      "key": "6:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#m6",
+      "key": "6:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "F#add9",
+      "key": "6:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G5",
+      "key": "7:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G6",
+      "key": "7:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G7",
+      "key": "7:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G9",
+      "key": "7:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G",
+      "key": "7::",
+      "existing_id": "978f3afd-d5b0-496c-9ea4-d8bb50312fd7",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gm",
+      "key": "7:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gmaj7",
+      "key": "7:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gm7",
+      "key": "7:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gdim",
+      "key": "7:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gdim7",
+      "key": "7:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gaug",
+      "key": "7:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gsus2",
+      "key": "7:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gsus4",
+      "key": "7:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gm6",
+      "key": "7:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Gadd9",
+      "key": "7:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#5",
+      "key": "8:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#6",
+      "key": "8:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#7",
+      "key": "8:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#9",
+      "key": "8:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#",
+      "key": "8::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#m",
+      "key": "8:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#maj7",
+      "key": "8:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#m7",
+      "key": "8:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#dim",
+      "key": "8:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#dim7",
+      "key": "8:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#aug",
+      "key": "8:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#sus2",
+      "key": "8:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#sus4",
+      "key": "8:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#m6",
+      "key": "8:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "G#add9",
+      "key": "8:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A5",
+      "key": "9:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A6",
+      "key": "9:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A7",
+      "key": "9:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A9",
+      "key": "9:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A",
+      "key": "9::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Am",
+      "key": "9:m:",
+      "existing_id": "25fb0de6-f6e7-4a98-8984-ca18fb0ca43f",
+      "operation": "REUSE_ID_NO_UPDATE",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Amaj7",
+      "key": "9:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Am7",
+      "key": "9:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Adim",
+      "key": "9:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Adim7",
+      "key": "9:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Aaug",
+      "key": "9:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Asus2",
+      "key": "9:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Asus4",
+      "key": "9:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Am6",
+      "key": "9:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Aadd9",
+      "key": "9:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#5",
+      "key": "10:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#6",
+      "key": "10:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#7",
+      "key": "10:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#9",
+      "key": "10:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#",
+      "key": "10::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#m",
+      "key": "10:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#maj7",
+      "key": "10:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#m7",
+      "key": "10:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#dim",
+      "key": "10:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#dim7",
+      "key": "10:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#aug",
+      "key": "10:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#sus2",
+      "key": "10:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#sus4",
+      "key": "10:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#m6",
+      "key": "10:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "A#add9",
+      "key": "10:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "B5",
+      "key": "11:5:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "B6",
+      "key": "11:6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "B7",
+      "key": "11:7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "B9",
+      "key": "11:9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "B",
+      "key": "11::",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bm",
+      "key": "11:m:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bmaj7",
+      "key": "11:maj7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bm7",
+      "key": "11:m7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bdim",
+      "key": "11:dim:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bdim7",
+      "key": "11:dim7:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Baug",
+      "key": "11:aug:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bsus2",
+      "key": "11:sus2:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bsus4",
+      "key": "11:sus4:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Bm6",
+      "key": "11:m6:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    },
+    {
+      "identity": "Badd9",
+      "key": "11:add9:",
+      "existing_id": null,
+      "operation": "DEFER_NO_APPROVED_DEFAULT",
+      "approved_voicing_ids": []
+    }
+  ],
+  "rules": [
+    "Never update existing identity/default/notes or delete any data",
+    "Resolve enharmonic identity before insert; ambiguous match stops",
+    "Skip existing physical shape and deterministic import UUID; never overwrite changed Admin entries",
+    "Alias/UUID/unique-default conflict stops and rolls back",
+    "Record only inserted IDs from this run; no broad cleanup",
+    "Classifying APPROVED does not authorize import or migration"
+  ]
+}

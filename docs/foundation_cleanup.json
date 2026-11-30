@@ -1,0 +1,38 @@
+{
+  "deleted_empty_or_unreferenced_placeholder": [
+    "lib/core/utils/formatters.dart",
+    "lib/core/utils/validators.dart",
+    "lib/features/auth/widgets/auth_text_field.dart",
+    "lib/features/auth/widgets/social_login_button.dart",
+    "lib/features/chords/models/chord_model.dart",
+    "lib/features/chords/screens/chord_detail_sheet.dart",
+    "lib/features/chords/services/chord_service.dart",
+    "lib/features/exercises/models/exercise_question_model.dart",
+    "lib/features/exercises/screens/interactive_exercise_screen.dart",
+    "lib/features/exercises/services/exercise_service.dart",
+    "lib/features/favorites/models/favorite_item_model.dart",
+    "lib/features/favorites/services/favorite_service.dart",
+    "lib/features/practice/models/guitar_string_note.dart",
+    "lib/features/practice/models/practice_session_model.dart",
+    "lib/features/practice/screens/practice_session_screen.dart",
+    "lib/features/practice/screens/tuner_screen.dart",
+    "lib/features/practice/services/session_service.dart",
+    "lib/features/practice/widgets/bpm_dial.dart",
+    "lib/features/practice/widgets/headstock_widget.dart",
+    "lib/features/practice/widgets/pitch_meter.dart",
+    "lib/features/progress/models/progress_summary_model.dart",
+    "lib/features/songs/models/song_model.dart",
+    "lib/features/songs/screens/song_detail_screen.dart",
+    "lib/features/songs/screens/song_library_screen.dart",
+    "lib/features/songs/services/song_service.dart",
+    "lib/shared/models/difficulty_level.dart",
+    "lib/shared/widgets/feature_placeholder_screen.dart"
+  ],
+  "preserved": [
+    "SQL review and migrations",
+    "tests and fixtures",
+    "local history",
+    "assets",
+    "uncommitted application code"
+  ]
+}

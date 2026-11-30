@@ -1,0 +1,14 @@
+[
+  {
+    "id": "f832bd6f-884b-4aca-95f9-f2a067541bc6",
+    "chord_id": "9c8c9f62-fa50-5783-a6e1-4db8cc41aeaa",
+    "frets": [-1, 0, 2, 2, 2, 0],
+    "fingers": [0, 0, 1, 1, 1, 0],
+    "barres": [{"fret": 2, "finger": 1, "to_string": 2, "from_string": 4}],
+    "base_fret": 1,
+    "difficulty": "basic",
+    "position": 1,
+    "is_default": false,
+    "notes": "Dùng ngón trỏ chặn cả 3 dây 234."
+  }
+]

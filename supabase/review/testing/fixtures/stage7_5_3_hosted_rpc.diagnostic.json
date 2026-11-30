@@ -1,0 +1,37 @@
+{
+  "actual": {
+    "acl": [
+      "postgres=X/postgres",
+      "service_role=X/postgres"
+    ],
+    "body": "\r\nDECLARE result public.chord_voicings; target uuid := COALESCE(p_id,gen_random_uuid());\r\nBEGIN\r\n  PERFORM 1 FROM public.chords WHERE id=p_chord_id FOR UPDATE;\r\n  IF NOT FOUND THEN RAISE EXCEPTION 'Chord not found' USING ERRCODE='P0002'; END IF;\r\n  IF p_id IS NOT NULL AND NOT EXISTS(SELECT 1 FROM public.chord_voicings WHERE id=p_id AND chord_id=p_chord_id) THEN\r\n    RAISE EXCEPTION 'Voicing not found for chord' USING ERRCODE='P0002';\r\n  END IF;\r\n  IF (p_data->>'is_default')::boolean THEN UPDATE public.chord_voicings SET is_default=false WHERE chord_id=p_chord_id AND is_default; END IF;\r\n  INSERT INTO public.chord_voicings(id,chord_id,frets,fingers,barres,base_fret,difficulty,position,is_default,notes)\r\n  VALUES(target,p_chord_id,ARRAY(SELECT jsonb_array_elements_text(p_data->'frets')::integer),ARRAY(SELECT jsonb_array_elements_text(p_data->'fingers')::integer),p_data->'barres',(p_data->>'base_fret')::integer,p_data->>'difficulty',(p_data->>'position')::integer,(p_data->>'is_default')::boolean,COALESCE(p_data->>'notes',''))\r\n  ON CONFLICT(id) DO UPDATE SET frets=excluded.frets,fingers=excluded.fingers,barres=excluded.barres,base_fret=excluded.base_fret,difficulty=excluded.difficulty,position=excluded.position,is_default=excluded.is_default,notes=excluded.notes\r\n  RETURNING * INTO result;\r\n  IF result.is_default THEN UPDATE public.chords SET positions=result.frets,fingers=result.fingers,base_fret=result.base_fret,level=result.difficulty WHERE id=p_chord_id; END IF;\r\n  RETURN to_jsonb(result);\r\nEND ",
+    "kind": "f",
+    "owner": "postgres",
+    "body_md5": "b95f3eefec49c2ea40eca14df612c163",
+    "settings": [
+      "search_path=pg_catalog"
+    ],
+    "definition": "CREATE OR REPLACE FUNCTION public.stage70_save_voicing(p_id uuid, p_chord_id uuid, p_data jsonb)\n RETURNS jsonb\n LANGUAGE plpgsql\n SET search_path TO 'pg_catalog'\nAS $function$\r\nDECLARE result public.chord_voicings; target uuid := COALESCE(p_id,gen_random_uuid());\r\nBEGIN\r\n  PERFORM 1 FROM public.chords WHERE id=p_chord_id FOR UPDATE;\r\n  IF NOT FOUND THEN RAISE EXCEPTION 'Chord not found' USING ERRCODE='P0002'; END IF;\r\n  IF p_id IS NOT NULL AND NOT EXISTS(SELECT 1 FROM public.chord_voicings WHERE id=p_id AND chord_id=p_chord_id) THEN\r\n    RAISE EXCEPTION 'Voicing not found for chord' USING ERRCODE='P0002';\r\n  END IF;\r\n  IF (p_data->>'is_default')::boolean THEN UPDATE public.chord_voicings SET is_default=false WHERE chord_id=p_chord_id AND is_default; END IF;\r\n  INSERT INTO public.chord_voicings(id,chord_id,frets,fingers,barres,base_fret,difficulty,position,is_default,notes)\r\n  VALUES(target,p_chord_id,ARRAY(SELECT jsonb_array_elements_text(p_data->'frets')::integer),ARRAY(SELECT jsonb_array_elements_text(p_data->'fingers')::integer),p_data->'barres',(p_data->>'base_fret')::integer,p_data->>'difficulty',(p_data->>'position')::integer,(p_data->>'is_default')::boolean,COALESCE(p_data->>'notes',''))\r\n  ON CONFLICT(id) DO UPDATE SET frets=excluded.frets,fingers=excluded.fingers,barres=excluded.barres,base_fret=excluded.base_fret,difficulty=excluded.difficulty,position=excluded.position,is_default=excluded.is_default,notes=excluded.notes\r\n  RETURNING * INTO result;\r\n  IF result.is_default THEN UPDATE public.chords SET positions=result.frets,fingers=result.fingers,base_fret=result.base_fret,level=result.difficulty WHERE id=p_chord_id; END IF;\r\n  RETURN to_jsonb(result);\r\nEND $function$\n",
+    "volatility": "v",
+    "lf_body_md5": "8a4a71a31052131b846975a5adfa9601",
+    "return_type": "jsonb",
+    "security_definer": false
+  },
+  "subconditions": {
+    "returns_jsonb": true,
+    "target_exists": true,
+    "metadata_valid": true,
+    "owner_postgres": true,
+    "raw_body_equal": true,
+    "single_overload": true,
+    "security_invoker": true,
+    "exact_search_path": true,
+    "ordinary_function": true,
+    "volatile_function": true,
+    "required_execute_acl": true,
+    "known_execute_grantees": true,
+    "line_ending_only_equal": true,
+    "original_raw_hash_matches": false
+  },
+  "reported_classification": "EXACT_BASELINE_MATCH"
+}

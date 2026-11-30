@@ -1,0 +1,123 @@
+{
+  "scope": "LOCAL PostgreSQL 17 ONLY; fake data; no Supabase connection or release approval",
+  "full_core_run": "PASS",
+  "checks": [
+    {
+      "name": "Actual running engine is PostgreSQL major 17",
+      "status": "PASS"
+    },
+    {
+      "name": "Whole unchanged pending stops at false gate before migration DDL",
+      "status": "PASS"
+    },
+    {
+      "name": "Closed gate leaves transaction aborted",
+      "status": "PASS"
+    },
+    {
+      "name": "Closed-gate rollback preserves complete fixture baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "RAM-only test changes exactly gate + four fixture identity declarations",
+      "status": "PASS"
+    },
+    {
+      "name": "Complete Core: all 39 statements, original ordering/settings/postconditions and final ROLLBACK",
+      "status": "PASS"
+    },
+    {
+      "name": "Complete successful Core rollback restores rows, metadata, policies, keys, ACLs and signup",
+      "status": "PASS"
+    },
+    {
+      "name": "375 effective ACL cells, grant options and runtime/membership checks PASS before rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "All standalone postflight Core contract checks PASS on PostgreSQL 17",
+      "status": "PASS"
+    },
+    {
+      "name": "Backfill creates only user/active for all three existing fake users",
+      "status": "PASS"
+    },
+    {
+      "name": "All old lessons become draft with original rows retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Old users/profiles/reminders/progress and handle_new_user definition unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual Core ACL postcondition catches injected role-update grant",
+      "status": "PASS"
+    },
+    {
+      "name": "Savepoint rollback removes injected ACL privilege",
+      "status": "PASS"
+    },
+    {
+      "name": "Active user sees only published lesson",
+      "status": "PASS"
+    },
+    {
+      "name": "User cannot self-promote",
+      "status": "PASS"
+    },
+    {
+      "name": "User cannot edit access status",
+      "status": "PASS"
+    },
+    {
+      "name": "Blocked user sees no lessons",
+      "status": "PASS"
+    },
+    {
+      "name": "Admin JWT-equivalent role sees draft and published",
+      "status": "PASS"
+    },
+    {
+      "name": "Backend-equivalent status UPDATE WHERE role=user RETURNING succeeds",
+      "status": "PASS"
+    },
+    {
+      "name": "Service role cannot update role",
+      "status": "PASS"
+    },
+    {
+      "name": "Both real fixture signup triggers run and preserve profile/reminder defaults",
+      "status": "PASS"
+    },
+    {
+      "name": "Probe run rolls back all Core DDL and additional fake user/content/access changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Injected post-DDL failure aborts complete Core transaction",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit rollback after injected failure restores all baseline rows/metadata/ACLs",
+      "status": "PASS"
+    }
+  ],
+  "source_sha256": "8f4be87ca7e7ba0f518709e766ba359776f179f01e802a106622bcdfadcec2ea",
+  "pending_sha256": "1c28a04020c5a08a0f4579a09f56fd7c8206d9e06254618d936e3e95f9fd5299",
+  "in_memory_approval_explicitly_allowed": true,
+  "engine": {
+    "version": "PostgreSQL 17.5 on wasm32-unknown-linux-gnu, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5), 32-bit",
+    "version_num": 170005,
+    "database": "postgres",
+    "operator": "postgres",
+    "system_identifier": "7707705424800317482"
+  },
+  "operator_limit": "PGlite built-in postgres remains superuser; ALTER ROLE NOSUPERUSER is unsupported (0A000). This is not exact hosted operator equivalence.",
+  "memory_sql_sha256": "f8d00b81ce675ea520080d079714f40138a84941e70e4e2751eb7c8f7b4d5290",
+  "full_core_top_level_results": 39,
+  "status": "PASS_LOCAL_PG17_ONLY",
+  "inputs_unchanged": true,
+  "supabase_connections": 0,
+  "commit_statements_issued": 0
+}

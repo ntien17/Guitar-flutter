@@ -1,0 +1,7834 @@
+{
+  "version": 1,
+  "review_only": true,
+  "physical_playability": "Named movable templates and open shapes; pitch/finger validation is not human playability acceptance.",
+  "identities": [
+    {
+      "id": "b8ec0718-0dbe-5e4f-98e0-3409887c4f7d",
+      "key": "0:5:",
+      "name": "C5",
+      "root": 0,
+      "quality": "5",
+      "aliases": [
+        "C5"
+      ],
+      "voicings": [
+        {
+          "id": "5262d0f4-03f0-57c5-b6bc-41690ab3deeb",
+          "frets": [
+            8,
+            10,
+            10,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "122749ea-4009-5218-9a14-a04d301c3671",
+      "key": "0:6:",
+      "name": "C6",
+      "root": 0,
+      "quality": "6",
+      "aliases": [
+        "C6"
+      ],
+      "voicings": [
+        {
+          "id": "5cb4a825-bf5a-5535-8696-14ec9dbdf513",
+          "frets": [
+            -1,
+            3,
+            5,
+            5,
+            5,
+            5
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "775d1ccf-b597-5af9-94f3-5c7ad86945b9",
+      "key": "0:7:",
+      "name": "C7",
+      "root": 0,
+      "quality": "7",
+      "aliases": [
+        "C7"
+      ],
+      "voicings": [
+        {
+          "id": "495537ed-d063-5e6d-9949-a6eb72e6bde2",
+          "frets": [
+            8,
+            10,
+            8,
+            9,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a082aa3-e4ad-585c-93d4-8bb2ac572939",
+      "key": "0:9:",
+      "name": "C9",
+      "root": 0,
+      "quality": "9",
+      "aliases": [
+        "C9"
+      ],
+      "voicings": [
+        {
+          "id": "04f5e8ca-127f-5893-89b3-287c7fab1e20",
+          "frets": [
+            -1,
+            3,
+            2,
+            3,
+            3,
+            3
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5d96d0c-9a74-583c-8dea-ba6f4107cbef",
+      "key": "0::",
+      "name": "C",
+      "root": 0,
+      "quality": "",
+      "aliases": [
+        "C"
+      ],
+      "voicings": [
+        {
+          "id": "acb36ab1-91d3-5087-bf04-0309d2051db2",
+          "frets": [
+            -1,
+            3,
+            2,
+            0,
+            1,
+            0
+          ],
+          "fingers": [
+            0,
+            3,
+            2,
+            0,
+            1,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "84b1d5a4-a0e1-5447-8eec-2e1ac7ab644d",
+          "frets": [
+            8,
+            10,
+            10,
+            9,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6ca59a8-3827-536a-bce1-340740937bb3",
+      "key": "0:m:",
+      "name": "Cm",
+      "root": 0,
+      "quality": "m",
+      "aliases": [
+        "Cm"
+      ],
+      "voicings": [
+        {
+          "id": "2f27f29a-458b-5d11-82f5-ee68c13e49ec",
+          "frets": [
+            8,
+            10,
+            10,
+            8,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d01368c-e166-5025-b7be-001fc1745272",
+      "key": "0:maj7:",
+      "name": "Cmaj7",
+      "root": 0,
+      "quality": "maj7",
+      "aliases": [
+        "Cmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "1d2270c3-98a9-5353-aaa5-4d1d08363340",
+          "frets": [
+            8,
+            -1,
+            9,
+            9,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5e4a589-c072-520c-95d3-1a9bc9eef289",
+      "key": "0:m7:",
+      "name": "Cm7",
+      "root": 0,
+      "quality": "m7",
+      "aliases": [
+        "Cm7"
+      ],
+      "voicings": [
+        {
+          "id": "15680f47-3368-5b19-b6a5-a5015f1c8a46",
+          "frets": [
+            8,
+            10,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "729f1225-f350-5f45-9911-79fa87f550d7",
+      "key": "0:dim:",
+      "name": "Cdim",
+      "root": 0,
+      "quality": "dim",
+      "aliases": [
+        "Cdim"
+      ],
+      "voicings": [
+        {
+          "id": "92a5fdc0-6442-51ad-a086-f8d32324aca8",
+          "frets": [
+            -1,
+            3,
+            4,
+            5,
+            4,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "209f8068-518d-5771-9294-7c7d9c556d90",
+      "key": "0:dim7:",
+      "name": "Cdim7",
+      "root": 0,
+      "quality": "dim7",
+      "aliases": [
+        "Cdim7"
+      ],
+      "voicings": [
+        {
+          "id": "db84d092-e758-5ad1-98cc-36a91a9d13b7",
+          "frets": [
+            -1,
+            3,
+            4,
+            2,
+            4,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "110f28c4-f8fa-53c0-b419-6cfa356e62d5",
+      "key": "0:aug:",
+      "name": "Caug",
+      "root": 0,
+      "quality": "aug",
+      "aliases": [
+        "Caug"
+      ],
+      "voicings": [
+        {
+          "id": "d0db57d1-dcae-5333-947b-f84207ceafd7",
+          "frets": [
+            -1,
+            3,
+            2,
+            1,
+            1,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b686451-06ac-515f-96b7-ef72b6142440",
+      "key": "0:sus2:",
+      "name": "Csus2",
+      "root": 0,
+      "quality": "sus2",
+      "aliases": [
+        "Csus2"
+      ],
+      "voicings": [
+        {
+          "id": "dedb6027-d8fb-5b27-81ac-129344b41046",
+          "frets": [
+            -1,
+            3,
+            5,
+            5,
+            3,
+            3
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50dd02fb-9a52-5b44-9fa9-20fdc3a7e96c",
+      "key": "0:sus4:",
+      "name": "Csus4",
+      "root": 0,
+      "quality": "sus4",
+      "aliases": [
+        "Csus4"
+      ],
+      "voicings": [
+        {
+          "id": "40e1cf84-5cf9-59a4-b72a-477c51a8b455",
+          "frets": [
+            8,
+            10,
+            10,
+            10,
+            8,
+            8
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 10,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "813573d1-02d1-56f9-b093-9fbadfd1bdaa",
+      "key": "0:m6:",
+      "name": "Cm6",
+      "root": 0,
+      "quality": "m6",
+      "aliases": [
+        "Cm6"
+      ],
+      "voicings": [
+        {
+          "id": "9533480d-d45d-55b3-9850-30f5da87d8a3",
+          "frets": [
+            8,
+            -1,
+            7,
+            8,
+            8,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f49c4f42-45c6-5751-b9bd-9f07f1023d59",
+      "key": "0:add9:",
+      "name": "Cadd9",
+      "root": 0,
+      "quality": "add9",
+      "aliases": [
+        "Cadd9"
+      ],
+      "voicings": [
+        {
+          "id": "23a2f2da-68ac-50d9-863f-34a6d84019a8",
+          "frets": [
+            -1,
+            3,
+            5,
+            7,
+            5,
+            3
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3aad64fa-f927-5812-b189-f28570d0dfbf",
+      "key": "1:5:",
+      "name": "C#5",
+      "root": 1,
+      "quality": "5",
+      "aliases": [
+        "C#5",
+        "Db5"
+      ],
+      "voicings": [
+        {
+          "id": "1ec2b26a-d5bd-5146-8d50-ae005f8c457c",
+          "frets": [
+            9,
+            11,
+            11,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "845e669b-2487-59e5-9028-9cdc3f4346e4",
+      "key": "1:6:",
+      "name": "C#6",
+      "root": 1,
+      "quality": "6",
+      "aliases": [
+        "C#6",
+        "Db6"
+      ],
+      "voicings": [
+        {
+          "id": "d6ad424d-8d83-50c3-84ea-39250e107c1e",
+          "frets": [
+            -1,
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ce4e725-3687-5fd3-862c-dc46061acb3f",
+      "key": "1:7:",
+      "name": "C#7",
+      "root": 1,
+      "quality": "7",
+      "aliases": [
+        "C#7",
+        "Db7"
+      ],
+      "voicings": [
+        {
+          "id": "80cda301-49c2-54cb-84b0-95557f0c47b8",
+          "frets": [
+            9,
+            11,
+            9,
+            10,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3b367c1-d776-51dc-b59d-e045ea5b13dd",
+      "key": "1:9:",
+      "name": "C#9",
+      "root": 1,
+      "quality": "9",
+      "aliases": [
+        "C#9",
+        "Db9"
+      ],
+      "voicings": [
+        {
+          "id": "9e6e0fb3-7fb7-5b2b-aeec-02e4dacb96b7",
+          "frets": [
+            -1,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eae7acd-6495-5061-93ee-56b6d34d6782",
+      "key": "1::",
+      "name": "C#",
+      "root": 1,
+      "quality": "",
+      "aliases": [
+        "C#",
+        "Db"
+      ],
+      "voicings": [
+        {
+          "id": "eec6c22d-6123-5cac-b1f0-b31272e70b5c",
+          "frets": [
+            9,
+            11,
+            11,
+            10,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c558c6f5-46ce-5b34-9179-86d171659958",
+      "key": "1:m:",
+      "name": "C#m",
+      "root": 1,
+      "quality": "m",
+      "aliases": [
+        "C#m",
+        "Dbm"
+      ],
+      "voicings": [
+        {
+          "id": "e38f3cec-4695-55d3-8fc0-24abd72277ee",
+          "frets": [
+            9,
+            11,
+            11,
+            9,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52568d8e-63dd-50a2-a344-81bad14adb33",
+      "key": "1:maj7:",
+      "name": "C#maj7",
+      "root": 1,
+      "quality": "maj7",
+      "aliases": [
+        "C#maj7",
+        "Dbmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "95cc0549-2687-5097-9ebd-e5f2af8ae023",
+          "frets": [
+            9,
+            -1,
+            10,
+            10,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9513b466-ddbf-5910-acbf-a6603abf6454",
+      "key": "1:m7:",
+      "name": "C#m7",
+      "root": 1,
+      "quality": "m7",
+      "aliases": [
+        "C#m7",
+        "Dbm7"
+      ],
+      "voicings": [
+        {
+          "id": "b795d17c-8f04-5c7d-a419-647ae09cbb4e",
+          "frets": [
+            9,
+            11,
+            9,
+            9,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71aed60b-b77c-5ef3-9cb9-a5141b5eae5d",
+      "key": "1:dim:",
+      "name": "C#dim",
+      "root": 1,
+      "quality": "dim",
+      "aliases": [
+        "C#dim",
+        "Dbdim"
+      ],
+      "voicings": [
+        {
+          "id": "5d8aed37-b1f7-501c-849e-5ccdee3af8d7",
+          "frets": [
+            -1,
+            4,
+            5,
+            6,
+            5,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "2b69313c-23be-5c4e-809f-cf73c68599c6",
+      "key": "1:dim7:",
+      "name": "C#dim7",
+      "root": 1,
+      "quality": "dim7",
+      "aliases": [
+        "C#dim7",
+        "Dbdim7"
+      ],
+      "voicings": [
+        {
+          "id": "4cec69a7-f54e-5c10-9ae8-2df35e8da5d1",
+          "frets": [
+            -1,
+            4,
+            5,
+            3,
+            5,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "5a9d3acf-ad52-5421-b946-456ed016ac25",
+      "key": "1:aug:",
+      "name": "C#aug",
+      "root": 1,
+      "quality": "aug",
+      "aliases": [
+        "C#aug",
+        "Dbaug"
+      ],
+      "voicings": [
+        {
+          "id": "cfdb0528-ad55-54a4-8343-a46deb7acf96",
+          "frets": [
+            -1,
+            4,
+            3,
+            2,
+            2,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e9fd991-33a8-5838-953f-ad0a96a09b94",
+      "key": "1:sus2:",
+      "name": "C#sus2",
+      "root": 1,
+      "quality": "sus2",
+      "aliases": [
+        "C#sus2",
+        "Dbsus2"
+      ],
+      "voicings": [
+        {
+          "id": "2d918f6b-ac04-591a-a3c0-b7f3397f571d",
+          "frets": [
+            -1,
+            4,
+            6,
+            6,
+            4,
+            4
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8ed92a1-3457-5023-90d3-5ba1a81bbf17",
+      "key": "1:sus4:",
+      "name": "C#sus4",
+      "root": 1,
+      "quality": "sus4",
+      "aliases": [
+        "C#sus4",
+        "Dbsus4"
+      ],
+      "voicings": [
+        {
+          "id": "5ea1b9a1-acbb-5600-bbcf-b9c56d281c9c",
+          "frets": [
+            9,
+            11,
+            11,
+            11,
+            9,
+            9
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 11,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f40cdcc2-c816-58a6-8f3f-5b9b8e7406a5",
+      "key": "1:m6:",
+      "name": "C#m6",
+      "root": 1,
+      "quality": "m6",
+      "aliases": [
+        "C#m6",
+        "Dbm6"
+      ],
+      "voicings": [
+        {
+          "id": "b8eaac58-b957-5b8b-9419-6a455a50b21f",
+          "frets": [
+            9,
+            -1,
+            8,
+            9,
+            9,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e5ea90d-de45-5d0a-9523-a473097ecd02",
+      "key": "1:add9:",
+      "name": "C#add9",
+      "root": 1,
+      "quality": "add9",
+      "aliases": [
+        "C#add9",
+        "Dbadd9"
+      ],
+      "voicings": [
+        {
+          "id": "d68c6b0c-c8d5-56c5-82fe-454891dbc511",
+          "frets": [
+            -1,
+            4,
+            6,
+            8,
+            6,
+            4
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cf7b0e3-1fdb-5245-81b5-48abc8c94ea5",
+      "key": "2:5:",
+      "name": "D5",
+      "root": 2,
+      "quality": "5",
+      "aliases": [
+        "D5"
+      ],
+      "voicings": [
+        {
+          "id": "2d0d2b69-c6ea-5138-9099-c23b995dc658",
+          "frets": [
+            10,
+            12,
+            12,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "c6d60b47-7ed9-5d3f-b7f2-3dbf618c9431",
+      "key": "2:6:",
+      "name": "D6",
+      "root": 2,
+      "quality": "6",
+      "aliases": [
+        "D6"
+      ],
+      "voicings": [
+        {
+          "id": "8594dea1-f3c7-5cf8-9910-4626b52a88cf",
+          "frets": [
+            -1,
+            5,
+            7,
+            7,
+            7,
+            7
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f0681af-4f91-5884-8442-725d9b106201",
+      "key": "2:7:",
+      "name": "D7",
+      "root": 2,
+      "quality": "7",
+      "aliases": [
+        "D7"
+      ],
+      "voicings": [
+        {
+          "id": "cfb66e97-7ba6-5df6-bef0-9156c4c23af7",
+          "frets": [
+            10,
+            12,
+            10,
+            11,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aec478b7-e9bd-5cf1-95f4-46aa1ef82496",
+      "key": "2:9:",
+      "name": "D9",
+      "root": 2,
+      "quality": "9",
+      "aliases": [
+        "D9"
+      ],
+      "voicings": [
+        {
+          "id": "bd3ba02c-aa5f-5b5a-acbb-1fc1c53d59bc",
+          "frets": [
+            -1,
+            5,
+            4,
+            5,
+            5,
+            5
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcfc6f86-3a2f-5adf-b720-89da7212944e",
+      "key": "2::",
+      "name": "D",
+      "root": 2,
+      "quality": "",
+      "aliases": [
+        "D"
+      ],
+      "voicings": [
+        {
+          "id": "f11acd40-1a2f-5bb6-8c30-29ec03ba07ff",
+          "frets": [
+            -1,
+            -1,
+            0,
+            2,
+            3,
+            2
+          ],
+          "fingers": [
+            0,
+            0,
+            0,
+            1,
+            3,
+            2
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "bffed312-d1eb-5e87-9379-63dfda783477",
+          "frets": [
+            10,
+            12,
+            12,
+            11,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69de99e2-e04e-5a1a-a510-8b09598b34ef",
+      "key": "2:m:",
+      "name": "Dm",
+      "root": 2,
+      "quality": "m",
+      "aliases": [
+        "Dm"
+      ],
+      "voicings": [
+        {
+          "id": "a4b513d6-adbf-5de0-9a13-6d09ec178ae7",
+          "frets": [
+            -1,
+            -1,
+            0,
+            2,
+            3,
+            1
+          ],
+          "fingers": [
+            0,
+            0,
+            0,
+            2,
+            3,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "37fc356b-1fd7-51f2-8538-cc2e24c0e2f0",
+          "frets": [
+            10,
+            12,
+            12,
+            10,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23ee640a-094e-5686-ada8-0043d21f9106",
+      "key": "2:maj7:",
+      "name": "Dmaj7",
+      "root": 2,
+      "quality": "maj7",
+      "aliases": [
+        "Dmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "c53cb089-0e68-5daa-a5fb-85cc7b89b670",
+          "frets": [
+            10,
+            -1,
+            11,
+            11,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c52c9ec5-048e-5659-bd5e-5536ddfe2732",
+      "key": "2:m7:",
+      "name": "Dm7",
+      "root": 2,
+      "quality": "m7",
+      "aliases": [
+        "Dm7"
+      ],
+      "voicings": [
+        {
+          "id": "512ca754-2eff-5b4e-a429-51e1707ef14a",
+          "frets": [
+            10,
+            12,
+            10,
+            10,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7c2ae2a-3827-578c-b2dd-aa44420ab937",
+      "key": "2:dim:",
+      "name": "Ddim",
+      "root": 2,
+      "quality": "dim",
+      "aliases": [
+        "Ddim"
+      ],
+      "voicings": [
+        {
+          "id": "5222d865-13a5-5ab2-bc43-5216a157aaf5",
+          "frets": [
+            -1,
+            5,
+            6,
+            7,
+            6,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "83048587-5854-5adb-bc48-86087f2e6975",
+      "key": "2:dim7:",
+      "name": "Ddim7",
+      "root": 2,
+      "quality": "dim7",
+      "aliases": [
+        "Ddim7"
+      ],
+      "voicings": [
+        {
+          "id": "71cfdff0-24e5-507c-a241-8b3b1a81cdab",
+          "frets": [
+            -1,
+            5,
+            6,
+            4,
+            6,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "0118ebc8-041d-5177-b0c7-ea1321a6ae9c",
+      "key": "2:aug:",
+      "name": "Daug",
+      "root": 2,
+      "quality": "aug",
+      "aliases": [
+        "Daug"
+      ],
+      "voicings": [
+        {
+          "id": "b0d9c3c1-99e0-5e12-abbd-1c411bfffc03",
+          "frets": [
+            -1,
+            5,
+            4,
+            3,
+            3,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca047480-883e-5079-98a1-4051475d49c8",
+      "key": "2:sus2:",
+      "name": "Dsus2",
+      "root": 2,
+      "quality": "sus2",
+      "aliases": [
+        "Dsus2"
+      ],
+      "voicings": [
+        {
+          "id": "29e92002-6569-5ce3-a020-bb0a0a723b00",
+          "frets": [
+            -1,
+            5,
+            7,
+            7,
+            5,
+            5
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8784b95d-672b-5dab-86ed-7f616cfbe047",
+      "key": "2:sus4:",
+      "name": "Dsus4",
+      "root": 2,
+      "quality": "sus4",
+      "aliases": [
+        "Dsus4"
+      ],
+      "voicings": [
+        {
+          "id": "0568f3dd-2caa-5ce9-a7b2-bffd6c35cf07",
+          "frets": [
+            10,
+            12,
+            12,
+            12,
+            10,
+            10
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 12,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0f59338-e538-57f4-80fd-c3f9206df967",
+      "key": "2:m6:",
+      "name": "Dm6",
+      "root": 2,
+      "quality": "m6",
+      "aliases": [
+        "Dm6"
+      ],
+      "voicings": [
+        {
+          "id": "02f2d862-cb73-5dd5-85bf-23cd7e114e8f",
+          "frets": [
+            10,
+            -1,
+            9,
+            10,
+            10,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebbbfce1-f2a2-5d10-b1e9-d55ead7765ce",
+      "key": "2:add9:",
+      "name": "Dadd9",
+      "root": 2,
+      "quality": "add9",
+      "aliases": [
+        "Dadd9"
+      ],
+      "voicings": [
+        {
+          "id": "c17d4e28-3115-55d8-bf51-2c73e13ff434",
+          "frets": [
+            -1,
+            5,
+            7,
+            9,
+            7,
+            5
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7538868-c9a5-56d6-b441-39b18a3bdce0",
+      "key": "3:5:",
+      "name": "D#5",
+      "root": 3,
+      "quality": "5",
+      "aliases": [
+        "D#5",
+        "Eb5"
+      ],
+      "voicings": [
+        {
+          "id": "eb43cace-4ce6-566a-8e54-1a02a8589b50",
+          "frets": [
+            11,
+            13,
+            13,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "49542ef0-e49b-539e-966e-8f66aee0aea5",
+      "key": "3:6:",
+      "name": "D#6",
+      "root": 3,
+      "quality": "6",
+      "aliases": [
+        "D#6",
+        "Eb6"
+      ],
+      "voicings": [
+        {
+          "id": "cc907ec0-dcb0-54c6-a3b4-6925bc516762",
+          "frets": [
+            -1,
+            6,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8275a42a-a41c-5fc6-9d8a-03cd08f0d8dc",
+      "key": "3:7:",
+      "name": "D#7",
+      "root": 3,
+      "quality": "7",
+      "aliases": [
+        "D#7",
+        "Eb7"
+      ],
+      "voicings": [
+        {
+          "id": "78237cfb-cb18-5eef-adb6-30cf9fbe68d6",
+          "frets": [
+            11,
+            13,
+            11,
+            12,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdc1010d-5da6-5053-96d2-6168ddfcbd02",
+      "key": "3:9:",
+      "name": "D#9",
+      "root": 3,
+      "quality": "9",
+      "aliases": [
+        "D#9",
+        "Eb9"
+      ],
+      "voicings": [
+        {
+          "id": "f3fa4b67-e565-5b41-9ad0-e4b5a5e9b23e",
+          "frets": [
+            -1,
+            6,
+            5,
+            6,
+            6,
+            6
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0692241f-c2c0-515b-9d48-e2eca3c627a6",
+      "key": "3::",
+      "name": "D#",
+      "root": 3,
+      "quality": "",
+      "aliases": [
+        "D#",
+        "Eb"
+      ],
+      "voicings": [
+        {
+          "id": "52c20bdb-9d2e-58fe-b018-55bd397bc2d2",
+          "frets": [
+            11,
+            13,
+            13,
+            12,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6d33231-8722-5e91-8583-a2bb5b1bb16b",
+      "key": "3:m:",
+      "name": "D#m",
+      "root": 3,
+      "quality": "m",
+      "aliases": [
+        "D#m",
+        "Ebm"
+      ],
+      "voicings": [
+        {
+          "id": "201a9b02-56ba-5507-a2f8-38eb0742abf8",
+          "frets": [
+            11,
+            13,
+            13,
+            11,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd17f1b7-986b-59df-afae-e722fa59f82e",
+      "key": "3:maj7:",
+      "name": "D#maj7",
+      "root": 3,
+      "quality": "maj7",
+      "aliases": [
+        "D#maj7",
+        "Ebmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "6a1d4701-d6d9-542a-a15d-b6b7a0af22cf",
+          "frets": [
+            11,
+            -1,
+            12,
+            12,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d1e114f-b92e-54f9-ab45-50690d1c641b",
+      "key": "3:m7:",
+      "name": "D#m7",
+      "root": 3,
+      "quality": "m7",
+      "aliases": [
+        "D#m7",
+        "Ebm7"
+      ],
+      "voicings": [
+        {
+          "id": "650da9fe-547f-51a2-9ba2-92bc62796c7e",
+          "frets": [
+            11,
+            13,
+            11,
+            11,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96aaeed8-c798-5209-a0aa-5478db067948",
+      "key": "3:dim:",
+      "name": "D#dim",
+      "root": 3,
+      "quality": "dim",
+      "aliases": [
+        "D#dim",
+        "Ebdim"
+      ],
+      "voicings": [
+        {
+          "id": "0d152fca-c67a-507c-93f1-eca18366125a",
+          "frets": [
+            -1,
+            6,
+            7,
+            8,
+            7,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "c86eccdd-5a7c-54d4-8233-aee0c142f092",
+      "key": "3:dim7:",
+      "name": "D#dim7",
+      "root": 3,
+      "quality": "dim7",
+      "aliases": [
+        "D#dim7",
+        "Ebdim7"
+      ],
+      "voicings": [
+        {
+          "id": "cb5678aa-01bd-5c02-b92f-56ab27731f83",
+          "frets": [
+            -1,
+            6,
+            7,
+            5,
+            7,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "c8692db4-c083-571d-8ac5-b281175c6648",
+      "key": "3:aug:",
+      "name": "D#aug",
+      "root": 3,
+      "quality": "aug",
+      "aliases": [
+        "D#aug",
+        "Ebaug"
+      ],
+      "voicings": [
+        {
+          "id": "9c2bb587-51c1-577b-a714-dfdcdbc5509d",
+          "frets": [
+            -1,
+            6,
+            5,
+            4,
+            4,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63a016dd-e59d-506d-ba52-1b98a79d78d1",
+      "key": "3:sus2:",
+      "name": "D#sus2",
+      "root": 3,
+      "quality": "sus2",
+      "aliases": [
+        "D#sus2",
+        "Ebsus2"
+      ],
+      "voicings": [
+        {
+          "id": "32b25d41-12a1-5100-afb0-11fe7af8f967",
+          "frets": [
+            -1,
+            6,
+            8,
+            8,
+            6,
+            6
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a200a346-6a60-5cad-b812-3281dfa04da1",
+      "key": "3:sus4:",
+      "name": "D#sus4",
+      "root": 3,
+      "quality": "sus4",
+      "aliases": [
+        "D#sus4",
+        "Ebsus4"
+      ],
+      "voicings": [
+        {
+          "id": "66337376-6af1-5f39-8aa2-401fec661d2f",
+          "frets": [
+            11,
+            13,
+            13,
+            13,
+            11,
+            11
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 13,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77b36016-fb0e-5def-be7b-2ba2a502818d",
+      "key": "3:m6:",
+      "name": "D#m6",
+      "root": 3,
+      "quality": "m6",
+      "aliases": [
+        "D#m6",
+        "Ebm6"
+      ],
+      "voicings": [
+        {
+          "id": "d0585de2-096a-5093-a3e8-dda0f9ea6281",
+          "frets": [
+            11,
+            -1,
+            10,
+            11,
+            11,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db5c26df-5fc8-5158-b2c9-27b9e1fd31b0",
+      "key": "3:add9:",
+      "name": "D#add9",
+      "root": 3,
+      "quality": "add9",
+      "aliases": [
+        "D#add9",
+        "Ebadd9"
+      ],
+      "voicings": [
+        {
+          "id": "b8d9017c-a564-572c-9c62-78f43546e7c8",
+          "frets": [
+            -1,
+            6,
+            8,
+            10,
+            8,
+            6
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9aa0c445-de8d-5637-a168-946879de2c7d",
+      "key": "4:5:",
+      "name": "E5",
+      "root": 4,
+      "quality": "5",
+      "aliases": [
+        "E5"
+      ],
+      "voicings": [
+        {
+          "id": "d7e7cbaf-43dc-5cad-97a1-5d7ded267dc7",
+          "frets": [
+            12,
+            14,
+            14,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "7f007260-2b8c-5c60-8800-259b24bbad30",
+      "key": "4:6:",
+      "name": "E6",
+      "root": 4,
+      "quality": "6",
+      "aliases": [
+        "E6"
+      ],
+      "voicings": [
+        {
+          "id": "39a2c1da-85fa-5f7a-9357-dcda79d12e14",
+          "frets": [
+            -1,
+            7,
+            9,
+            9,
+            9,
+            9
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f5b3f70-7cfb-59e7-9ca8-7b036c3bfb95",
+      "key": "4:7:",
+      "name": "E7",
+      "root": 4,
+      "quality": "7",
+      "aliases": [
+        "E7"
+      ],
+      "voicings": [
+        {
+          "id": "b3ef3e79-6575-57e6-a4f2-a3f2253ba243",
+          "frets": [
+            12,
+            14,
+            12,
+            13,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f02ff5c2-75f1-59f6-bb74-4de12dffba67",
+      "key": "4:9:",
+      "name": "E9",
+      "root": 4,
+      "quality": "9",
+      "aliases": [
+        "E9"
+      ],
+      "voicings": [
+        {
+          "id": "a2b72f7f-2265-507c-91fc-5544eae404d0",
+          "frets": [
+            -1,
+            7,
+            6,
+            7,
+            7,
+            7
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e927ff70-e56e-50db-85f8-577e8ae49324",
+      "key": "4::",
+      "name": "E",
+      "root": 4,
+      "quality": "",
+      "aliases": [
+        "E"
+      ],
+      "voicings": [
+        {
+          "id": "16fe621d-c94d-54d7-a6c1-3add043a470e",
+          "frets": [
+            0,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "5e9dd9dd-5e4e-56ee-95d9-1782325ddf3b",
+          "frets": [
+            12,
+            14,
+            14,
+            13,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9f47149-8853-5998-9d1e-9fcdf626dfd3",
+      "key": "4:m:",
+      "name": "Em",
+      "root": 4,
+      "quality": "m",
+      "aliases": [
+        "Em"
+      ],
+      "voicings": [
+        {
+          "id": "ca4b4de2-7371-5138-938d-2c3dcb8c696f",
+          "frets": [
+            0,
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "02d4eda3-5357-585c-8c5e-9ba2f9a08ea8",
+          "frets": [
+            12,
+            14,
+            14,
+            12,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cf564e6-ce16-54e8-ac36-43f8681e3cca",
+      "key": "4:maj7:",
+      "name": "Emaj7",
+      "root": 4,
+      "quality": "maj7",
+      "aliases": [
+        "Emaj7"
+      ],
+      "voicings": [
+        {
+          "id": "5f939e58-234b-5f38-a8d8-31787af1c318",
+          "frets": [
+            12,
+            -1,
+            13,
+            13,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3efaadf2-66ff-5405-b8a0-5394fcd5cb88",
+      "key": "4:m7:",
+      "name": "Em7",
+      "root": 4,
+      "quality": "m7",
+      "aliases": [
+        "Em7"
+      ],
+      "voicings": [
+        {
+          "id": "12c3d24a-9e15-5c68-983f-b252fbe5b15e",
+          "frets": [
+            12,
+            14,
+            12,
+            12,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a43c398d-ce4d-50f5-852a-fc372edaf8c7",
+      "key": "4:dim:",
+      "name": "Edim",
+      "root": 4,
+      "quality": "dim",
+      "aliases": [
+        "Edim"
+      ],
+      "voicings": [
+        {
+          "id": "a147020f-7ebb-5acd-969f-296f1fd02408",
+          "frets": [
+            -1,
+            7,
+            8,
+            9,
+            8,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "b4798edf-8526-57b3-80c5-a74f3e061c6c",
+      "key": "4:dim7:",
+      "name": "Edim7",
+      "root": 4,
+      "quality": "dim7",
+      "aliases": [
+        "Edim7"
+      ],
+      "voicings": [
+        {
+          "id": "95c4c2bf-89e4-5a17-a320-8e7308812d01",
+          "frets": [
+            -1,
+            7,
+            8,
+            6,
+            8,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "3afa68be-b0c8-5e22-8e86-38414740318b",
+      "key": "4:aug:",
+      "name": "Eaug",
+      "root": 4,
+      "quality": "aug",
+      "aliases": [
+        "Eaug"
+      ],
+      "voicings": [
+        {
+          "id": "f9224493-9fa8-5e74-a353-29361d7efcf2",
+          "frets": [
+            -1,
+            7,
+            6,
+            5,
+            5,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246157bd-62cf-56df-a3df-da417727cb02",
+      "key": "4:sus2:",
+      "name": "Esus2",
+      "root": 4,
+      "quality": "sus2",
+      "aliases": [
+        "Esus2"
+      ],
+      "voicings": [
+        {
+          "id": "d9bc0096-3881-52b3-835c-29e375402bdc",
+          "frets": [
+            -1,
+            7,
+            9,
+            9,
+            7,
+            7
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74a0e4c6-266c-5e1e-b968-80d9f968d37a",
+      "key": "4:sus4:",
+      "name": "Esus4",
+      "root": 4,
+      "quality": "sus4",
+      "aliases": [
+        "Esus4"
+      ],
+      "voicings": [
+        {
+          "id": "0b32609a-404f-5552-88d8-5e5e3b0281fa",
+          "frets": [
+            12,
+            14,
+            14,
+            14,
+            12,
+            12
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 14,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d06a5e51-3ee7-547d-b205-c4ba7e8f8e92",
+      "key": "4:m6:",
+      "name": "Em6",
+      "root": 4,
+      "quality": "m6",
+      "aliases": [
+        "Em6"
+      ],
+      "voicings": [
+        {
+          "id": "25ba40d2-b683-519b-a216-3c33f5e4e618",
+          "frets": [
+            12,
+            -1,
+            11,
+            12,
+            12,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d468f74-c3dc-5b93-ad36-018baeadaa6b",
+      "key": "4:add9:",
+      "name": "Eadd9",
+      "root": 4,
+      "quality": "add9",
+      "aliases": [
+        "Eadd9"
+      ],
+      "voicings": [
+        {
+          "id": "c2575a3b-0f28-5566-8041-2aee677bae87",
+          "frets": [
+            -1,
+            7,
+            9,
+            11,
+            9,
+            7
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca815feb-c1bd-5a3b-b2b2-d8837d882b78",
+      "key": "5:5:",
+      "name": "F5",
+      "root": 5,
+      "quality": "5",
+      "aliases": [
+        "F5"
+      ],
+      "voicings": [
+        {
+          "id": "9732ac43-7a59-5566-8895-763fd525be1d",
+          "frets": [
+            1,
+            3,
+            3,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "47ef3e03-b35e-5aa0-8a06-8a19e50f4c65",
+      "key": "5:6:",
+      "name": "F6",
+      "root": 5,
+      "quality": "6",
+      "aliases": [
+        "F6"
+      ],
+      "voicings": [
+        {
+          "id": "56ac77d2-2c36-5af3-8bca-51d72335d34b",
+          "frets": [
+            -1,
+            8,
+            10,
+            10,
+            10,
+            10
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addb3d8f-bb87-5000-9ab9-1664ce04d483",
+      "key": "5:7:",
+      "name": "F7",
+      "root": 5,
+      "quality": "7",
+      "aliases": [
+        "F7"
+      ],
+      "voicings": [
+        {
+          "id": "62f18c5c-a6e0-585a-b3b8-b275fdd372b7",
+          "frets": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08260e8e-543f-55ee-b935-f639f9c876db",
+      "key": "5:9:",
+      "name": "F9",
+      "root": 5,
+      "quality": "9",
+      "aliases": [
+        "F9"
+      ],
+      "voicings": [
+        {
+          "id": "ea2cc6cc-e5c2-5c89-9b30-09efcb41a57f",
+          "frets": [
+            -1,
+            8,
+            7,
+            8,
+            8,
+            8
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f55cb30a-4f77-50c8-8672-c714e3fb73eb",
+      "key": "5::",
+      "name": "F",
+      "root": 5,
+      "quality": "",
+      "aliases": [
+        "F"
+      ],
+      "voicings": [
+        {
+          "id": "7b05c01b-07ac-55c3-9473-6dd07eee1fc4",
+          "frets": [
+            1,
+            3,
+            3,
+            2,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd285cc9-69c5-5910-854b-8548ce0e373c",
+      "key": "5:m:",
+      "name": "Fm",
+      "root": 5,
+      "quality": "m",
+      "aliases": [
+        "Fm"
+      ],
+      "voicings": [
+        {
+          "id": "aafa45a8-cff4-5d5f-a1a0-75747a5fb705",
+          "frets": [
+            1,
+            3,
+            3,
+            1,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4daaf4a-4b74-5b2b-8868-4402335512ed",
+      "key": "5:maj7:",
+      "name": "Fmaj7",
+      "root": 5,
+      "quality": "maj7",
+      "aliases": [
+        "Fmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "1f9b3e37-25d2-596c-bd42-6c37d42f3a99",
+          "frets": [
+            1,
+            -1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fc756a8-21ef-5223-9aca-fe96a10e7e6e",
+      "key": "5:m7:",
+      "name": "Fm7",
+      "root": 5,
+      "quality": "m7",
+      "aliases": [
+        "Fm7"
+      ],
+      "voicings": [
+        {
+          "id": "8835dd7c-d6cb-5ace-bdf4-bbd29b4eb242",
+          "frets": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61cc76a3-4f0f-50d9-b5ab-1e3dca589ae4",
+      "key": "5:dim:",
+      "name": "Fdim",
+      "root": 5,
+      "quality": "dim",
+      "aliases": [
+        "Fdim"
+      ],
+      "voicings": [
+        {
+          "id": "b8f4f832-453b-5729-be61-d46b51c3b67e",
+          "frets": [
+            -1,
+            8,
+            9,
+            10,
+            9,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "81d236ec-f986-5098-a95a-19154515f12c",
+      "key": "5:dim7:",
+      "name": "Fdim7",
+      "root": 5,
+      "quality": "dim7",
+      "aliases": [
+        "Fdim7"
+      ],
+      "voicings": [
+        {
+          "id": "08d047e1-d3f4-519e-97cd-d7da25f30484",
+          "frets": [
+            -1,
+            8,
+            9,
+            7,
+            9,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "5e50593d-bd72-57fe-b311-df77657c474a",
+      "key": "5:aug:",
+      "name": "Faug",
+      "root": 5,
+      "quality": "aug",
+      "aliases": [
+        "Faug"
+      ],
+      "voicings": [
+        {
+          "id": "ddf3fe96-af81-5f8e-bac6-32413b516698",
+          "frets": [
+            -1,
+            8,
+            7,
+            6,
+            6,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4fab518-6f8e-5269-a9a5-d2488534653d",
+      "key": "5:sus2:",
+      "name": "Fsus2",
+      "root": 5,
+      "quality": "sus2",
+      "aliases": [
+        "Fsus2"
+      ],
+      "voicings": [
+        {
+          "id": "010fa57e-6922-56b0-a83c-3e84fcfdf038",
+          "frets": [
+            -1,
+            8,
+            10,
+            10,
+            8,
+            8
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6b1170a-ad9a-5bca-8447-cba15aac9fde",
+      "key": "5:sus4:",
+      "name": "Fsus4",
+      "root": 5,
+      "quality": "sus4",
+      "aliases": [
+        "Fsus4"
+      ],
+      "voicings": [
+        {
+          "id": "725b4c46-9cc8-515d-9874-9682f62667bf",
+          "frets": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 3,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0e394bb-cba6-5905-a938-d3ff4f97a79b",
+      "key": "5:m6:",
+      "name": "Fm6",
+      "root": 5,
+      "quality": "m6",
+      "aliases": [
+        "Fm6"
+      ],
+      "voicings": [
+        {
+          "id": "d5fdb0d2-01a0-511b-9c42-82cd64f06043",
+          "frets": [
+            13,
+            -1,
+            12,
+            13,
+            13,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 13,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6971d201-10c4-5b09-8c9f-ba49f1c0d7f4",
+      "key": "5:add9:",
+      "name": "Fadd9",
+      "root": 5,
+      "quality": "add9",
+      "aliases": [
+        "Fadd9"
+      ],
+      "voicings": [
+        {
+          "id": "e2572fc0-708c-5599-9cb9-c5199a91092c",
+          "frets": [
+            -1,
+            8,
+            10,
+            12,
+            10,
+            8
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fd7e6c9-c230-5e29-9bcd-434fa4f8fa1b",
+      "key": "6:5:",
+      "name": "F#5",
+      "root": 6,
+      "quality": "5",
+      "aliases": [
+        "F#5",
+        "Gb5"
+      ],
+      "voicings": [
+        {
+          "id": "6b5c96f8-bfc1-5797-a6c5-eeb73b6d3bb1",
+          "frets": [
+            2,
+            4,
+            4,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "4928efaa-be60-54d6-83e3-6421896a72ab",
+      "key": "6:6:",
+      "name": "F#6",
+      "root": 6,
+      "quality": "6",
+      "aliases": [
+        "F#6",
+        "Gb6"
+      ],
+      "voicings": [
+        {
+          "id": "c17f3112-eb4f-5d28-b529-482940348c29",
+          "frets": [
+            -1,
+            9,
+            11,
+            11,
+            11,
+            11
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feaae785-e100-52fc-8687-60a14a9f29ad",
+      "key": "6:7:",
+      "name": "F#7",
+      "root": 6,
+      "quality": "7",
+      "aliases": [
+        "F#7",
+        "Gb7"
+      ],
+      "voicings": [
+        {
+          "id": "f1272424-d502-5022-9bba-db460343f789",
+          "frets": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "741856f2-79bf-5351-8343-f042ea547722",
+      "key": "6:9:",
+      "name": "F#9",
+      "root": 6,
+      "quality": "9",
+      "aliases": [
+        "F#9",
+        "Gb9"
+      ],
+      "voicings": [
+        {
+          "id": "5820cfb5-c883-5706-be38-736470a7825e",
+          "frets": [
+            -1,
+            9,
+            8,
+            9,
+            9,
+            9
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d64a21e-94fa-5701-9631-16028d3e295a",
+      "key": "6::",
+      "name": "F#",
+      "root": 6,
+      "quality": "",
+      "aliases": [
+        "F#",
+        "Gb"
+      ],
+      "voicings": [
+        {
+          "id": "5efb65cc-1744-54a9-b5cf-021f1b0d9145",
+          "frets": [
+            2,
+            4,
+            4,
+            3,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3852ab0e-fcb7-58db-a00d-0c85c7b7c123",
+      "key": "6:m:",
+      "name": "F#m",
+      "root": 6,
+      "quality": "m",
+      "aliases": [
+        "F#m",
+        "Gbm"
+      ],
+      "voicings": [
+        {
+          "id": "6ecfa8cd-1947-5b97-bbc7-ed617428d654",
+          "frets": [
+            2,
+            4,
+            4,
+            2,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50241f8d-8cf7-5c5c-ac0b-cae14fe1d23a",
+      "key": "6:maj7:",
+      "name": "F#maj7",
+      "root": 6,
+      "quality": "maj7",
+      "aliases": [
+        "F#maj7",
+        "Gbmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "e330a3ae-3348-5ee2-931e-9ee63d3ee4bc",
+          "frets": [
+            2,
+            -1,
+            3,
+            3,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70e5313f-8600-52c0-b6e0-e356266436f1",
+      "key": "6:m7:",
+      "name": "F#m7",
+      "root": 6,
+      "quality": "m7",
+      "aliases": [
+        "F#m7",
+        "Gbm7"
+      ],
+      "voicings": [
+        {
+          "id": "0d14de53-fd20-5ed7-ad2c-cd0c09780f7b",
+          "frets": [
+            2,
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0207fc91-698d-5feb-8f87-01965c77dd76",
+      "key": "6:dim:",
+      "name": "F#dim",
+      "root": 6,
+      "quality": "dim",
+      "aliases": [
+        "F#dim",
+        "Gbdim"
+      ],
+      "voicings": [
+        {
+          "id": "1ac3b4ad-03ab-527d-be98-61ccd6da7cbb",
+          "frets": [
+            -1,
+            9,
+            10,
+            11,
+            10,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "d36711a2-1703-5011-9013-1481afb8e24f",
+      "key": "6:dim7:",
+      "name": "F#dim7",
+      "root": 6,
+      "quality": "dim7",
+      "aliases": [
+        "F#dim7",
+        "Gbdim7"
+      ],
+      "voicings": [
+        {
+          "id": "22473f9b-d2b7-5625-bbc6-e27b0c06af77",
+          "frets": [
+            -1,
+            9,
+            10,
+            8,
+            10,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "d701855e-4e0e-5bc8-844c-de8948901ebd",
+      "key": "6:aug:",
+      "name": "F#aug",
+      "root": 6,
+      "quality": "aug",
+      "aliases": [
+        "F#aug",
+        "Gbaug"
+      ],
+      "voicings": [
+        {
+          "id": "a17c228e-4ccc-5ca9-a89c-3ceadc00e9a3",
+          "frets": [
+            -1,
+            9,
+            8,
+            7,
+            7,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f4fa341-367d-55a9-90c3-e4a0dd27fc84",
+      "key": "6:sus2:",
+      "name": "F#sus2",
+      "root": 6,
+      "quality": "sus2",
+      "aliases": [
+        "F#sus2",
+        "Gbsus2"
+      ],
+      "voicings": [
+        {
+          "id": "614e13ac-ed4f-52b6-935e-8e4e89f5ae23",
+          "frets": [
+            -1,
+            9,
+            11,
+            11,
+            9,
+            9
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fc24755-dc92-5b2f-829a-f2ebcf2def48",
+      "key": "6:sus4:",
+      "name": "F#sus4",
+      "root": 6,
+      "quality": "sus4",
+      "aliases": [
+        "F#sus4",
+        "Gbsus4"
+      ],
+      "voicings": [
+        {
+          "id": "e6f61970-7922-52f1-a464-37498ed677f6",
+          "frets": [
+            2,
+            4,
+            4,
+            4,
+            2,
+            2
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 4,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2605532-4652-53fe-a763-036fd884a77a",
+      "key": "6:m6:",
+      "name": "F#m6",
+      "root": 6,
+      "quality": "m6",
+      "aliases": [
+        "F#m6",
+        "Gbm6"
+      ],
+      "voicings": [
+        {
+          "id": "2f521efc-ade7-59bd-a3c5-5fe84307cd92",
+          "frets": [
+            2,
+            -1,
+            1,
+            2,
+            2,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44620802-2f4b-594d-bc7e-c4ed0ded0e21",
+      "key": "6:add9:",
+      "name": "F#add9",
+      "root": 6,
+      "quality": "add9",
+      "aliases": [
+        "F#add9",
+        "Gbadd9"
+      ],
+      "voicings": [
+        {
+          "id": "d0ef0606-f27b-5b7d-b69d-3524a7a8d5cf",
+          "frets": [
+            -1,
+            9,
+            11,
+            13,
+            11,
+            9
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a91ed4d-22b0-5f70-8961-0e8aaec50682",
+      "key": "7:5:",
+      "name": "G5",
+      "root": 7,
+      "quality": "5",
+      "aliases": [
+        "G5"
+      ],
+      "voicings": [
+        {
+          "id": "48ca998e-06a9-58a2-ae24-f679b09449c0",
+          "frets": [
+            3,
+            5,
+            5,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "1b9d83c5-404e-5cc1-be04-29bb0b3743ee",
+      "key": "7:6:",
+      "name": "G6",
+      "root": 7,
+      "quality": "6",
+      "aliases": [
+        "G6"
+      ],
+      "voicings": [
+        {
+          "id": "96466c9f-4c30-5eaf-83d5-2d782e650736",
+          "frets": [
+            -1,
+            10,
+            12,
+            12,
+            12,
+            12
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1612dec-64c8-57c1-bea7-19c4ced59ad2",
+      "key": "7:7:",
+      "name": "G7",
+      "root": 7,
+      "quality": "7",
+      "aliases": [
+        "G7"
+      ],
+      "voicings": [
+        {
+          "id": "61a37a91-6006-5445-9440-80145417bafd",
+          "frets": [
+            3,
+            5,
+            3,
+            4,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62c88368-00e8-58b8-b272-91972293b103",
+      "key": "7:9:",
+      "name": "G9",
+      "root": 7,
+      "quality": "9",
+      "aliases": [
+        "G9"
+      ],
+      "voicings": [
+        {
+          "id": "3f14cd40-5a31-5f20-be39-ccfdf99f7273",
+          "frets": [
+            -1,
+            10,
+            9,
+            10,
+            10,
+            10
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbc7608f-c586-5002-9b35-0c1f6499234d",
+      "key": "7::",
+      "name": "G",
+      "root": 7,
+      "quality": "",
+      "aliases": [
+        "G"
+      ],
+      "voicings": [
+        {
+          "id": "28b11b63-4083-57bf-af86-02b2edfd308f",
+          "frets": [
+            3,
+            2,
+            0,
+            0,
+            0,
+            3
+          ],
+          "fingers": [
+            2,
+            1,
+            0,
+            0,
+            0,
+            3
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "4e048aa6-61e3-52cc-8a86-335593cf369f",
+          "frets": [
+            3,
+            5,
+            5,
+            4,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6d70452-2bfe-5c43-9cc8-a4a336b16906",
+      "key": "7:m:",
+      "name": "Gm",
+      "root": 7,
+      "quality": "m",
+      "aliases": [
+        "Gm"
+      ],
+      "voicings": [
+        {
+          "id": "1ba0d5fb-d44a-5785-aaad-e96f5e9f2135",
+          "frets": [
+            3,
+            5,
+            5,
+            3,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "270592e5-13c9-553d-8e0a-fc2d1081983e",
+      "key": "7:maj7:",
+      "name": "Gmaj7",
+      "root": 7,
+      "quality": "maj7",
+      "aliases": [
+        "Gmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "0ef77ca9-a9be-5de9-8d92-0b6a2af9443f",
+          "frets": [
+            3,
+            -1,
+            4,
+            4,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a321885-fc35-568c-aa7d-071aafcc2689",
+      "key": "7:m7:",
+      "name": "Gm7",
+      "root": 7,
+      "quality": "m7",
+      "aliases": [
+        "Gm7"
+      ],
+      "voicings": [
+        {
+          "id": "f439d11a-d180-5cbf-a1f7-15fb701447fc",
+          "frets": [
+            3,
+            5,
+            3,
+            3,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a5accf4-d40a-54b7-a06c-e65c50353537",
+      "key": "7:dim:",
+      "name": "Gdim",
+      "root": 7,
+      "quality": "dim",
+      "aliases": [
+        "Gdim"
+      ],
+      "voicings": [
+        {
+          "id": "80de8f94-55fb-5cf0-b9de-cef919c400c9",
+          "frets": [
+            -1,
+            10,
+            11,
+            12,
+            11,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "7e7a30c6-0f21-5c87-99ed-9df8e75862b3",
+      "key": "7:dim7:",
+      "name": "Gdim7",
+      "root": 7,
+      "quality": "dim7",
+      "aliases": [
+        "Gdim7"
+      ],
+      "voicings": [
+        {
+          "id": "7e4ab40c-1a8e-5815-b362-7125a988c6a0",
+          "frets": [
+            -1,
+            10,
+            11,
+            9,
+            11,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "aeddc66f-56b0-5c64-a224-7a9051c7af78",
+      "key": "7:aug:",
+      "name": "Gaug",
+      "root": 7,
+      "quality": "aug",
+      "aliases": [
+        "Gaug"
+      ],
+      "voicings": [
+        {
+          "id": "4a47adeb-6acd-517c-afbf-6cfd3586b631",
+          "frets": [
+            -1,
+            10,
+            9,
+            8,
+            8,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 8,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 8,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1c2d450-7eb6-534f-9499-6109438ab6ad",
+      "key": "7:sus2:",
+      "name": "Gsus2",
+      "root": 7,
+      "quality": "sus2",
+      "aliases": [
+        "Gsus2"
+      ],
+      "voicings": [
+        {
+          "id": "6a9ac7dc-f007-5971-9c72-f9142a22bda6",
+          "frets": [
+            -1,
+            10,
+            12,
+            12,
+            10,
+            10
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a3c4117-1fcd-575a-8577-d7404758fd35",
+      "key": "7:sus4:",
+      "name": "Gsus4",
+      "root": 7,
+      "quality": "sus4",
+      "aliases": [
+        "Gsus4"
+      ],
+      "voicings": [
+        {
+          "id": "5b095a0b-ff6e-564a-ba50-1d6723bd468c",
+          "frets": [
+            3,
+            5,
+            5,
+            5,
+            3,
+            3
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 5,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c4105ab-2d2b-597d-babf-9e3e3939af37",
+      "key": "7:m6:",
+      "name": "Gm6",
+      "root": 7,
+      "quality": "m6",
+      "aliases": [
+        "Gm6"
+      ],
+      "voicings": [
+        {
+          "id": "8d566539-cd97-5e65-9e98-150b8265671d",
+          "frets": [
+            3,
+            -1,
+            2,
+            3,
+            3,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80cb6e29-ca4a-5d97-b1ef-e1916b352199",
+      "key": "7:add9:",
+      "name": "Gadd9",
+      "root": 7,
+      "quality": "add9",
+      "aliases": [
+        "Gadd9"
+      ],
+      "voicings": [
+        {
+          "id": "ee54a986-2126-566b-a5ea-148415a8557b",
+          "frets": [
+            -1,
+            10,
+            12,
+            14,
+            12,
+            10
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9101a740-58f1-5e27-ac4a-c07ffcab5541",
+      "key": "8:5:",
+      "name": "G#5",
+      "root": 8,
+      "quality": "5",
+      "aliases": [
+        "G#5",
+        "Ab5"
+      ],
+      "voicings": [
+        {
+          "id": "989fd178-ed1d-53ea-a2b6-c53d38ed5f90",
+          "frets": [
+            4,
+            6,
+            6,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "1394a6d0-dc37-5725-a393-baf97b41feb2",
+      "key": "8:6:",
+      "name": "G#6",
+      "root": 8,
+      "quality": "6",
+      "aliases": [
+        "G#6",
+        "Ab6"
+      ],
+      "voicings": [
+        {
+          "id": "dae4a67e-4b02-5acc-82ff-bd485614e709",
+          "frets": [
+            -1,
+            11,
+            13,
+            13,
+            13,
+            13
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 13,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85f7c315-0604-55c0-bfa8-0f5169f6f7a7",
+      "key": "8:7:",
+      "name": "G#7",
+      "root": 8,
+      "quality": "7",
+      "aliases": [
+        "G#7",
+        "Ab7"
+      ],
+      "voicings": [
+        {
+          "id": "a0e5649a-cf88-575b-b14a-47189486acd6",
+          "frets": [
+            4,
+            6,
+            4,
+            5,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ee68a0b-5aa4-5800-9fe3-b64cfbe745e5",
+      "key": "8:9:",
+      "name": "G#9",
+      "root": 8,
+      "quality": "9",
+      "aliases": [
+        "G#9",
+        "Ab9"
+      ],
+      "voicings": [
+        {
+          "id": "f6a0382d-2b68-5287-b488-49fc07166fdb",
+          "frets": [
+            -1,
+            11,
+            10,
+            11,
+            11,
+            11
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c2c165f-7171-5b12-a929-d54e7c4af5ac",
+      "key": "8::",
+      "name": "G#",
+      "root": 8,
+      "quality": "",
+      "aliases": [
+        "G#",
+        "Ab"
+      ],
+      "voicings": [
+        {
+          "id": "c7ac735c-48b7-55a3-8fc0-01bb6e631ee8",
+          "frets": [
+            4,
+            6,
+            6,
+            5,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d19e6633-b1f7-56cd-b4e0-14b70f51dc91",
+      "key": "8:m:",
+      "name": "G#m",
+      "root": 8,
+      "quality": "m",
+      "aliases": [
+        "G#m",
+        "Abm"
+      ],
+      "voicings": [
+        {
+          "id": "727b670a-44ab-55be-9394-33168de754a1",
+          "frets": [
+            4,
+            6,
+            6,
+            4,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81bc446c-4bdb-5250-9ca7-fd4056ce050b",
+      "key": "8:maj7:",
+      "name": "G#maj7",
+      "root": 8,
+      "quality": "maj7",
+      "aliases": [
+        "G#maj7",
+        "Abmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "6bcf8e6e-2cdd-507e-b602-8651f20a5e8c",
+          "frets": [
+            4,
+            -1,
+            5,
+            5,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ec38af6-cd5c-5147-9ca5-08111743c9ae",
+      "key": "8:m7:",
+      "name": "G#m7",
+      "root": 8,
+      "quality": "m7",
+      "aliases": [
+        "G#m7",
+        "Abm7"
+      ],
+      "voicings": [
+        {
+          "id": "3087fa36-a20d-5b18-ba0c-8ab4786212a0",
+          "frets": [
+            4,
+            6,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7f6f45e-9292-53eb-af23-4452dff98319",
+      "key": "8:dim:",
+      "name": "G#dim",
+      "root": 8,
+      "quality": "dim",
+      "aliases": [
+        "G#dim",
+        "Abdim"
+      ],
+      "voicings": [
+        {
+          "id": "02693a17-ca8c-56d6-b0be-ef6876dff654",
+          "frets": [
+            -1,
+            11,
+            12,
+            13,
+            12,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "209a7cdb-dfe5-51a4-9a07-b604fa5198cf",
+      "key": "8:dim7:",
+      "name": "G#dim7",
+      "root": 8,
+      "quality": "dim7",
+      "aliases": [
+        "G#dim7",
+        "Abdim7"
+      ],
+      "voicings": [
+        {
+          "id": "4fed5ebb-c32e-596b-aebc-0e2948679b37",
+          "frets": [
+            -1,
+            11,
+            12,
+            10,
+            12,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "a1ad767b-bc32-56b8-80c5-4ad7bacdd0d1",
+      "key": "8:aug:",
+      "name": "G#aug",
+      "root": 8,
+      "quality": "aug",
+      "aliases": [
+        "G#aug",
+        "Abaug"
+      ],
+      "voicings": [
+        {
+          "id": "fd0ca01a-6cfe-5175-833d-ee1aaa04cf5c",
+          "frets": [
+            -1,
+            11,
+            10,
+            9,
+            9,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 9,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 9,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a502b0a5-581a-5a2d-90ef-e53ed5c399f5",
+      "key": "8:sus2:",
+      "name": "G#sus2",
+      "root": 8,
+      "quality": "sus2",
+      "aliases": [
+        "G#sus2",
+        "Absus2"
+      ],
+      "voicings": [
+        {
+          "id": "66a5d610-9a5e-5824-9915-5110e5ce991d",
+          "frets": [
+            -1,
+            11,
+            13,
+            13,
+            11,
+            11
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b03444f2-0026-5b28-a685-fb7e13db1799",
+      "key": "8:sus4:",
+      "name": "G#sus4",
+      "root": 8,
+      "quality": "sus4",
+      "aliases": [
+        "G#sus4",
+        "Absus4"
+      ],
+      "voicings": [
+        {
+          "id": "4b97e98d-7d8c-5eba-a660-24f09bcfcca4",
+          "frets": [
+            4,
+            6,
+            6,
+            6,
+            4,
+            4
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 6,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eeae5ee-8da5-5385-afc0-c577f960c55e",
+      "key": "8:m6:",
+      "name": "G#m6",
+      "root": 8,
+      "quality": "m6",
+      "aliases": [
+        "G#m6",
+        "Abm6"
+      ],
+      "voicings": [
+        {
+          "id": "b09a27bd-3bb0-5157-883b-14fda0ddd83f",
+          "frets": [
+            4,
+            -1,
+            3,
+            4,
+            4,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 3,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8a7fedf4-3eb3-558a-aac4-3eca2b98d76b",
+      "key": "8:add9:",
+      "name": "G#add9",
+      "root": 8,
+      "quality": "add9",
+      "aliases": [
+        "G#add9",
+        "Abadd9"
+      ],
+      "voicings": [
+        {
+          "id": "6164edeb-b92d-5187-ac3d-d35561046334",
+          "frets": [
+            -1,
+            11,
+            13,
+            15,
+            13,
+            11
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd782734-b8df-5d67-a6cd-cdf19373145d",
+      "key": "9:5:",
+      "name": "A5",
+      "root": 9,
+      "quality": "5",
+      "aliases": [
+        "A5"
+      ],
+      "voicings": [
+        {
+          "id": "d1ae9cae-e607-5aea-a23d-865bfbe6df20",
+          "frets": [
+            5,
+            7,
+            7,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "a07c0211-9d47-5fe0-a664-ba24326700e5",
+      "key": "9:6:",
+      "name": "A6",
+      "root": 9,
+      "quality": "6",
+      "aliases": [
+        "A6"
+      ],
+      "voicings": [
+        {
+          "id": "09776137-bf47-54e7-8386-812da6ef652b",
+          "frets": [
+            -1,
+            12,
+            14,
+            14,
+            14,
+            14
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 14,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08a2b144-24d2-58ee-a595-25cdc91d10ef",
+      "key": "9:7:",
+      "name": "A7",
+      "root": 9,
+      "quality": "7",
+      "aliases": [
+        "A7"
+      ],
+      "voicings": [
+        {
+          "id": "8ba0e5e5-f33e-51a9-8581-b1a947b3dd1e",
+          "frets": [
+            5,
+            7,
+            5,
+            6,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14af39af-2846-533a-a77a-14030b5b3ce1",
+      "key": "9:9:",
+      "name": "A9",
+      "root": 9,
+      "quality": "9",
+      "aliases": [
+        "A9"
+      ],
+      "voicings": [
+        {
+          "id": "cf9527f6-462f-51f1-8c0e-e5c0934b4f77",
+          "frets": [
+            -1,
+            12,
+            11,
+            12,
+            12,
+            12
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c8c9f62-fa50-5783-a6e1-4db8cc41aeaa",
+      "key": "9::",
+      "name": "A",
+      "root": 9,
+      "quality": "",
+      "aliases": [
+        "A"
+      ],
+      "voicings": [
+        {
+          "id": "c95b6dfb-f606-532b-af20-582e40d19607",
+          "frets": [
+            -1,
+            0,
+            2,
+            2,
+            2,
+            0
+          ],
+          "fingers": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "d025e02d-826d-5ca1-ac66-94bad76fe357",
+          "frets": [
+            5,
+            7,
+            7,
+            6,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bba1a699-4219-562e-a7f0-ab1ec81fbd07",
+      "key": "9:m:",
+      "name": "Am",
+      "root": 9,
+      "quality": "m",
+      "aliases": [
+        "Am"
+      ],
+      "voicings": [
+        {
+          "id": "39990d87-05bf-57cf-82a9-8553e94f1a04",
+          "frets": [
+            -1,
+            0,
+            2,
+            2,
+            1,
+            0
+          ],
+          "fingers": [
+            0,
+            0,
+            2,
+            3,
+            1,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "basic",
+          "position": 0,
+          "notes": "Reviewed open-position shape",
+          "barres": []
+        },
+        {
+          "id": "63482db3-1119-5b70-8a31-010bac816f44",
+          "frets": [
+            5,
+            7,
+            7,
+            5,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5cbc475-dc3d-5571-bba3-8a083dd48a8c",
+      "key": "9:maj7:",
+      "name": "Amaj7",
+      "root": 9,
+      "quality": "maj7",
+      "aliases": [
+        "Amaj7"
+      ],
+      "voicings": [
+        {
+          "id": "85da2ac3-5061-5367-8993-bc3d6a2fc3a9",
+          "frets": [
+            5,
+            -1,
+            6,
+            6,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c3be8fc-9b68-5407-83ae-842190dca874",
+      "key": "9:m7:",
+      "name": "Am7",
+      "root": 9,
+      "quality": "m7",
+      "aliases": [
+        "Am7"
+      ],
+      "voicings": [
+        {
+          "id": "9f1df41a-eeb7-51ae-aa59-6561c03baf0e",
+          "frets": [
+            5,
+            7,
+            5,
+            5,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f060d7a-f325-5b49-ad32-a8bb2eae0ac4",
+      "key": "9:dim:",
+      "name": "Adim",
+      "root": 9,
+      "quality": "dim",
+      "aliases": [
+        "Adim"
+      ],
+      "voicings": [
+        {
+          "id": "be037d70-f544-5942-9527-f90e013d2cee",
+          "frets": [
+            -1,
+            12,
+            13,
+            14,
+            13,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "5c6360ab-7c1a-53f6-9831-b54618f22017",
+      "key": "9:dim7:",
+      "name": "Adim7",
+      "root": 9,
+      "quality": "dim7",
+      "aliases": [
+        "Adim7"
+      ],
+      "voicings": [
+        {
+          "id": "d13e6550-3036-5b27-ba3a-87e6dbb8eb70",
+          "frets": [
+            -1,
+            12,
+            13,
+            11,
+            13,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "1f3966f3-4637-56b5-967f-45b7101eb69b",
+      "key": "9:aug:",
+      "name": "Aaug",
+      "root": 9,
+      "quality": "aug",
+      "aliases": [
+        "Aaug"
+      ],
+      "voicings": [
+        {
+          "id": "22bfea00-179d-5d93-bf4f-b2a8ae5e3a22",
+          "frets": [
+            -1,
+            12,
+            11,
+            10,
+            10,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 10,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 10,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "220155e5-72fa-57c7-99ea-0f232c2e8eed",
+      "key": "9:sus2:",
+      "name": "Asus2",
+      "root": 9,
+      "quality": "sus2",
+      "aliases": [
+        "Asus2"
+      ],
+      "voicings": [
+        {
+          "id": "4e6add8c-0fb5-5a2c-b1ec-612f47bd1d2d",
+          "frets": [
+            -1,
+            12,
+            14,
+            14,
+            12,
+            12
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ac93a6e-097b-5010-88ce-ad382d67157d",
+      "key": "9:sus4:",
+      "name": "Asus4",
+      "root": 9,
+      "quality": "sus4",
+      "aliases": [
+        "Asus4"
+      ],
+      "voicings": [
+        {
+          "id": "e0891b49-22bf-5ae4-8d46-d0795f911553",
+          "frets": [
+            5,
+            7,
+            7,
+            7,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 7,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c59071b-98a4-5807-910b-68c4507f3d81",
+      "key": "9:m6:",
+      "name": "Am6",
+      "root": 9,
+      "quality": "m6",
+      "aliases": [
+        "Am6"
+      ],
+      "voicings": [
+        {
+          "id": "8531cc2c-528e-50b5-b202-c943b5b3d390",
+          "frets": [
+            5,
+            -1,
+            4,
+            5,
+            5,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 4,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 5,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6902e08b-7b6f-5c4d-bf36-719f67ee7a50",
+      "key": "9:add9:",
+      "name": "Aadd9",
+      "root": 9,
+      "quality": "add9",
+      "aliases": [
+        "Aadd9"
+      ],
+      "voicings": [
+        {
+          "id": "e3b98663-f127-5e5b-8f33-0aab78ab14d8",
+          "frets": [
+            -1,
+            12,
+            14,
+            16,
+            14,
+            12
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62451e5f-3c11-5b53-93a9-ea3ea9781e8a",
+      "key": "10:5:",
+      "name": "A#5",
+      "root": 10,
+      "quality": "5",
+      "aliases": [
+        "A#5",
+        "Bb5"
+      ],
+      "voicings": [
+        {
+          "id": "6d77339a-0957-5af3-8a2b-9d51775a127d",
+          "frets": [
+            6,
+            8,
+            8,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "d7d05000-ff76-57d7-ac9c-6541bc41682e",
+      "key": "10:6:",
+      "name": "A#6",
+      "root": 10,
+      "quality": "6",
+      "aliases": [
+        "A#6",
+        "Bb6"
+      ],
+      "voicings": [
+        {
+          "id": "a75274dd-fabf-55ba-9756-ea41ee7baad7",
+          "frets": [
+            -1,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 3,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e729cf7e-a8b3-52bd-9c3e-601eafa0a177",
+      "key": "10:7:",
+      "name": "A#7",
+      "root": 10,
+      "quality": "7",
+      "aliases": [
+        "A#7",
+        "Bb7"
+      ],
+      "voicings": [
+        {
+          "id": "69171526-a82e-56a6-b603-33ce8bd9ae7b",
+          "frets": [
+            6,
+            8,
+            6,
+            7,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af773a37-e420-523f-bc9a-7f0c70c5250a",
+      "key": "10:9:",
+      "name": "A#9",
+      "root": 10,
+      "quality": "9",
+      "aliases": [
+        "A#9",
+        "Bb9"
+      ],
+      "voicings": [
+        {
+          "id": "d2534289-ac87-5689-8bf5-335ce8e4a6a2",
+          "frets": [
+            -1,
+            13,
+            12,
+            13,
+            13,
+            13
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 13,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28f7ad31-044b-5186-8c89-e48325437521",
+      "key": "10::",
+      "name": "A#",
+      "root": 10,
+      "quality": "",
+      "aliases": [
+        "A#",
+        "Bb"
+      ],
+      "voicings": [
+        {
+          "id": "f0abf855-42a8-58bb-b5f2-d6f302721d58",
+          "frets": [
+            6,
+            8,
+            8,
+            7,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae1a432f-f6b2-5ec9-b15d-ed936726a1d9",
+      "key": "10:m:",
+      "name": "A#m",
+      "root": 10,
+      "quality": "m",
+      "aliases": [
+        "A#m",
+        "Bbm"
+      ],
+      "voicings": [
+        {
+          "id": "bc577502-9db5-55bb-8ab6-0906b330f76d",
+          "frets": [
+            6,
+            8,
+            8,
+            6,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e43e6b4-2324-5ba6-ad2d-1b2ad9c4deb6",
+      "key": "10:maj7:",
+      "name": "A#maj7",
+      "root": 10,
+      "quality": "maj7",
+      "aliases": [
+        "A#maj7",
+        "Bbmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "fa17c111-eb12-5cd7-8c19-9a9f940d3dff",
+          "frets": [
+            6,
+            -1,
+            7,
+            7,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "521e22d0-992b-5321-82f9-eb1fa076380f",
+      "key": "10:m7:",
+      "name": "A#m7",
+      "root": 10,
+      "quality": "m7",
+      "aliases": [
+        "A#m7",
+        "Bbm7"
+      ],
+      "voicings": [
+        {
+          "id": "a6d2958a-6769-5a08-96a6-5dd5e9d1ce1e",
+          "frets": [
+            6,
+            8,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f55316d7-bf35-5767-95ff-0b3c2eaacd26",
+      "key": "10:dim:",
+      "name": "A#dim",
+      "root": 10,
+      "quality": "dim",
+      "aliases": [
+        "A#dim",
+        "Bbdim"
+      ],
+      "voicings": [
+        {
+          "id": "9c863e24-40df-5977-82af-8cc1b53bca6a",
+          "frets": [
+            -1,
+            1,
+            2,
+            3,
+            2,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "89469ab0-3a9d-5ebf-9f10-3c08f58f0f3a",
+      "key": "10:dim7:",
+      "name": "A#dim7",
+      "root": 10,
+      "quality": "dim7",
+      "aliases": [
+        "A#dim7",
+        "Bbdim7"
+      ],
+      "voicings": [
+        {
+          "id": "8cd770f0-6ea7-5312-934f-08f5f5ff31b7",
+          "frets": [
+            -1,
+            13,
+            14,
+            12,
+            14,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "b6d29957-9a61-5c57-827f-b42f389a97b1",
+      "key": "10:aug:",
+      "name": "A#aug",
+      "root": 10,
+      "quality": "aug",
+      "aliases": [
+        "A#aug",
+        "Bbaug"
+      ],
+      "voicings": [
+        {
+          "id": "bd5efcee-9b2b-5f2c-8d6a-bcb6d1ba0b84",
+          "frets": [
+            -1,
+            13,
+            12,
+            11,
+            11,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 11,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 11,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d59bc9d-95af-5307-9f39-f7f957ffcad2",
+      "key": "10:sus2:",
+      "name": "A#sus2",
+      "root": 10,
+      "quality": "sus2",
+      "aliases": [
+        "A#sus2",
+        "Bbsus2"
+      ],
+      "voicings": [
+        {
+          "id": "d6e3b791-7e29-50b2-a9ee-181c9a3b5a45",
+          "frets": [
+            -1,
+            1,
+            3,
+            3,
+            1,
+            1
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a227ebaa-14a6-52b5-8672-f9116df27d69",
+      "key": "10:sus4:",
+      "name": "A#sus4",
+      "root": 10,
+      "quality": "sus4",
+      "aliases": [
+        "A#sus4",
+        "Bbsus4"
+      ],
+      "voicings": [
+        {
+          "id": "dfd091dd-715d-5638-9a16-ee89692985a2",
+          "frets": [
+            6,
+            8,
+            8,
+            8,
+            6,
+            6
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 8,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d47a4e7-fda2-5716-8288-094b0d4a7f93",
+      "key": "10:m6:",
+      "name": "A#m6",
+      "root": 10,
+      "quality": "m6",
+      "aliases": [
+        "A#m6",
+        "Bbm6"
+      ],
+      "voicings": [
+        {
+          "id": "21038603-a538-5d84-8673-17b510016192",
+          "frets": [
+            6,
+            -1,
+            5,
+            6,
+            6,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 5,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 6,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35c95443-4485-54d1-9bff-17432ab00efb",
+      "key": "10:add9:",
+      "name": "A#add9",
+      "root": 10,
+      "quality": "add9",
+      "aliases": [
+        "A#add9",
+        "Bbadd9"
+      ],
+      "voicings": [
+        {
+          "id": "a30c0f06-d078-5a18-8b4d-479c74ba2516",
+          "frets": [
+            -1,
+            1,
+            3,
+            5,
+            3,
+            1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 1,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96c6fa39-0cb7-5971-a703-bd759eedd035",
+      "key": "11:5:",
+      "name": "B5",
+      "root": 11,
+      "quality": "5",
+      "aliases": [
+        "B5"
+      ],
+      "voicings": [
+        {
+          "id": "af4ff5d7-7d66-5a78-a8d9-8a7614076642",
+          "frets": [
+            7,
+            9,
+            9,
+            -1,
+            -1,
+            -1
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            0,
+            0,
+            0
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string power chord",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "e01670ae-db64-5135-a3a5-813f04105974",
+      "key": "11:6:",
+      "name": "B6",
+      "root": 11,
+      "quality": "6",
+      "aliases": [
+        "B6"
+      ],
+      "voicings": [
+        {
+          "id": "db26bffd-00b0-5212-a311-334681bdeace",
+          "frets": [
+            -1,
+            2,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form major 6",
+          "barres": [
+            {
+              "fret": 4,
+              "from_string": 4,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adbca0ed-bb78-53f8-b60b-e6bd0302f03a",
+      "key": "11:7:",
+      "name": "B7",
+      "root": 11,
+      "quality": "7",
+      "aliases": [
+        "B7"
+      ],
+      "voicings": [
+        {
+          "id": "15fc1da1-f4f6-5ec0-9c07-df9557b93276",
+          "frets": [
+            7,
+            9,
+            7,
+            8,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form dominant 7",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a162c9fa-937c-538f-be80-d6f6529a0f84",
+      "key": "11:9:",
+      "name": "B9",
+      "root": 11,
+      "quality": "9",
+      "aliases": [
+        "B9"
+      ],
+      "voicings": [
+        {
+          "id": "802314ec-a327-54e4-8bec-528a3920a51c",
+          "frets": [
+            -1,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "fingers": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            3
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string dominant 9",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 3,
+              "to_string": 1,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "176b391b-6aa2-5bb1-8869-b13c56d26614",
+      "key": "11::",
+      "name": "B",
+      "root": 11,
+      "quality": "",
+      "aliases": [
+        "B"
+      ],
+      "voicings": [
+        {
+          "id": "59f253f5-dc3c-53ee-8c55-4cb49e1370c2",
+          "frets": [
+            7,
+            9,
+            9,
+            8,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form major",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65089d31-1aa6-5a6f-9b83-30ad32b140e4",
+      "key": "11:m:",
+      "name": "Bm",
+      "root": 11,
+      "quality": "m",
+      "aliases": [
+        "Bm"
+      ],
+      "voicings": [
+        {
+          "id": "413c5780-920c-5664-a72d-5ad6ebe0baa8",
+          "frets": [
+            7,
+            9,
+            9,
+            7,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c3b9ee8-e34d-5ab1-9e03-11a7f3eb48c8",
+      "key": "11:maj7:",
+      "name": "Bmaj7",
+      "root": 11,
+      "quality": "maj7",
+      "aliases": [
+        "Bmaj7"
+      ],
+      "voicings": [
+        {
+          "id": "99169626-3807-593c-aba9-5361b0e70d62",
+          "frets": [
+            7,
+            -1,
+            8,
+            8,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            0,
+            2,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string major 7",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "662cfc0a-70fe-5a27-b6d3-ed0676320890",
+      "key": "11:m7:",
+      "name": "Bm7",
+      "root": 11,
+      "quality": "m7",
+      "aliases": [
+        "Bm7"
+      ],
+      "voicings": [
+        {
+          "id": "7c0c0a40-7ee9-5b6f-b5f0-4e3def2d060e",
+          "frets": [
+            7,
+            9,
+            7,
+            7,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form minor 7",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ea1b6de-847d-54f7-b645-6aee9460fd2c",
+      "key": "11:dim:",
+      "name": "Bdim",
+      "root": 11,
+      "quality": "dim",
+      "aliases": [
+        "Bdim"
+      ],
+      "voicings": [
+        {
+          "id": "cd771181-bad3-58c8-a31c-bccaa252afbf",
+          "frets": [
+            -1,
+            2,
+            3,
+            4,
+            3,
+            -1
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished triad",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "afedab85-be4d-5b66-b75d-7b93f284f201",
+      "key": "11:dim7:",
+      "name": "Bdim7",
+      "root": 11,
+      "quality": "dim7",
+      "aliases": [
+        "Bdim7"
+      ],
+      "voicings": [
+        {
+          "id": "0b525913-6672-5340-91eb-3996b45900a4",
+          "frets": [
+            -1,
+            2,
+            3,
+            1,
+            3,
+            -1
+          ],
+          "fingers": [
+            0,
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "base_fret": 1,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string diminished 7",
+          "barres": []
+        }
+      ]
+    },
+    {
+      "id": "3fd3421d-30f7-5bc2-85fe-1c2af41a80f4",
+      "key": "11:aug:",
+      "name": "Baug",
+      "root": 11,
+      "quality": "aug",
+      "aliases": [
+        "Baug"
+      ],
+      "voicings": [
+        {
+          "id": "7304f5f9-f204-574f-9f6c-b50c985faf03",
+          "frets": [
+            -1,
+            14,
+            13,
+            12,
+            12,
+            -1
+          ],
+          "fingers": [
+            0,
+            4,
+            3,
+            1,
+            1,
+            0
+          ],
+          "base_fret": 12,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string augmented triad",
+          "barres": [
+            {
+              "fret": 12,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddb4283c-e67e-5a39-abd3-706ae5e84cb1",
+      "key": "11:sus2:",
+      "name": "Bsus2",
+      "root": 11,
+      "quality": "sus2",
+      "aliases": [
+        "Bsus2"
+      ],
+      "voicings": [
+        {
+          "id": "4095eb56-832b-55fb-89a5-a993bd2478e9",
+          "frets": [
+            -1,
+            2,
+            4,
+            4,
+            2,
+            2
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "A-form suspended 2",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32331187-f465-5b94-8a9e-d1b30a5bd659",
+      "key": "11:sus4:",
+      "name": "Bsus4",
+      "root": 11,
+      "quality": "sus4",
+      "aliases": [
+        "Bsus4"
+      ],
+      "voicings": [
+        {
+          "id": "d7889613-377e-5b38-83e1-e7a5ab06f8e9",
+          "frets": [
+            7,
+            9,
+            9,
+            9,
+            7,
+            7
+          ],
+          "fingers": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "base_fret": 7,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "E-form suspended 4",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 6,
+              "to_string": 1,
+              "finger": 1
+            },
+            {
+              "fret": 9,
+              "from_string": 5,
+              "to_string": 3,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51ccd143-58d6-5192-a43d-11ff3cfd0e81",
+      "key": "11:m6:",
+      "name": "Bm6",
+      "root": 11,
+      "quality": "m6",
+      "aliases": [
+        "Bm6"
+      ],
+      "voicings": [
+        {
+          "id": "066df1bd-832b-5386-a443-8cf30fa731be",
+          "frets": [
+            7,
+            -1,
+            6,
+            7,
+            7,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "base_fret": 6,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Sixth-string minor 6",
+          "barres": [
+            {
+              "fret": 7,
+              "from_string": 3,
+              "to_string": 2,
+              "finger": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae95b723-e938-5606-8fc2-4885e679191c",
+      "key": "11:add9:",
+      "name": "Badd9",
+      "root": 11,
+      "quality": "add9",
+      "aliases": [
+        "Badd9"
+      ],
+      "voicings": [
+        {
+          "id": "fc5d6efb-f028-5694-a300-1394ab069311",
+          "frets": [
+            -1,
+            2,
+            4,
+            6,
+            4,
+            2
+          ],
+          "fingers": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            1
+          ],
+          "base_fret": 2,
+          "difficulty": "intermediate",
+          "position": 1,
+          "notes": "Fifth-string add 9, wide stretch",
+          "barres": [
+            {
+              "fret": 2,
+              "from_string": 5,
+              "to_string": 1,
+              "finger": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
