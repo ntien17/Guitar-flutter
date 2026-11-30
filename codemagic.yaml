@@ -1,0 +1,31 @@
+workflows:
+  ios-unsigned:
+    name: Guitar Learning iOS Build
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+
+    environment:
+      flutter: 3.44.9
+      xcode: latest
+      cocoapods: default
+
+      groups:
+        - guitar_learning_config
+
+    scripts:
+      - name: Flutter dependencies
+        script: flutter pub get
+
+      - name: Analyze source code
+        script: flutter analyze
+
+      - name: Build iOS
+        script: |
+          flutter build ios --release --no-codesign \
+            --dart-define=SUPABASE_URL="$SUPABASE_URL" \
+            --dart-define=SUPABASE_ANON_KEY="$SUPABASE_ANON_KEY" \
+            --dart-define=API_BASE_URL="$API_BASE_URL"
+
+    artifacts:
+      - build/ios/iphoneos/*.app
+      - /tmp/xcodebuild_logs/*.log
