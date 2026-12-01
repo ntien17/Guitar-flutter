@@ -36,9 +36,9 @@ workflows:
       - name: Build iOS (unsigned)
         script: |
           flutter build ios --release --no-codesign \
-            --dart-define=SUPABASE_URL="$SUPABASE_URL" \
-            --dart-define=SUPABASE_ANON_KEY="$SUPABASE_ANON_KEY" \
-            --dart-define=API_BASE_URL="$API_BASE_URL"
+            --dart-define=SUPABASE_URL="https://tegpwgotenoqisbwigqv.supabase.co" \
+            --dart-define=SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRlZ3B3Z290ZW5vcWlzYndpZ3F2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI2ODk5NTMsImV4cCI6MjEwODI2NTk1M30.3QC--AWsOvhvpoCN1UOBMPxzuS5PS3SyXaEtRo0Sesk" \
+            --dart-define=API_BASE_URL="http://127.0.0.1:3000"
 
       - name: Export unsigned IPA
         script: |
