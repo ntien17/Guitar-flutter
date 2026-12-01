@@ -1,3 +1,4 @@
+
 workflows:
   ios-unsigned:
     name: Guitar Learning iOS Build
@@ -13,28 +14,41 @@ workflows:
         - guitar_learning_config
 
     scripts:
+      - name: Check build environment
+        script: |
+          flutter --version
+          xcodebuild -version
+          pod --version
+
       - name: Flutter dependencies
         script: flutter pub get
 
       - name: Analyze source code
         script: flutter analyze
 
+      - name: Check configuration
+        script: |
+          set -e
+          : "${SUPABASE_URL:?Missing SUPABASE_URL}"
+          : "${SUPABASE_ANON_KEY:?Missing SUPABASE_ANON_KEY}"
+          : "${API_BASE_URL:?Missing API_BASE_URL}"
+
       - name: Build iOS (unsigned)
         script: |
           flutter build ios --release --no-codesign \
             --dart-define=SUPABASE_URL="$SUPABASE_URL" \
-            --dart-define=SUPABASE_PUBLISHABLE_KEY="$SUPABASE_PUBLISHABLE_KEY" \
             --dart-define=SUPABASE_ANON_KEY="$SUPABASE_ANON_KEY" \
             --dart-define=API_BASE_URL="$API_BASE_URL"
 
-      - name: Package unsigned IPA
+      - name: Export unsigned IPA
         script: |
-          rm -rf build/ios/ipa
-          mkdir -p build/ios/ipa/Payload
-          cp -R build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
-          cd build/ios/ipa && zip -r -y GuitarLearning-unsigned.ipa Payload
+          set -e
+          mkdir -p build/ios/unsigned/Payload
+          cp -R build/ios/iphoneos/Runner.app \
+            build/ios/unsigned/Payload/
+          cd build/ios/unsigned
+          zip -qry GuitarLearning-unsigned.ipa Payload
 
     artifacts:
-      - build/ios/ipa/*.ipa
-      - build/ios/iphoneos/*.app
+      - build/ios/unsigned/*.ipa
       - /tmp/xcodebuild_logs/*.log
