@@ -1,7 +1,8 @@
+import type { IncomingMessage, ServerResponse } from "node:http";
 import { randomUUID } from "node:crypto";
 import express from "express";
 import cors from "cors";
-import type { AppConfig } from "./config/env.js";
+import { parseEnv, type AppConfig } from "./config/env.js";
 import { SupabaseClientFactory, type SupabaseClients } from "./lib/supabase.js";
 import { ApiError } from "./lib/api-error.js";
 import { AuthService } from "./services/auth.service.js";
@@ -79,4 +80,27 @@ export function createApp(
   app.use(notFound);
   app.use(errorHandler);
   return app;
+}
+
+let vercelApp: ReturnType<typeof createApp> | null = null;
+let vercelInitError: string | null = null;
+
+export default function handler(req: IncomingMessage, res: ServerResponse) {
+  if (!vercelApp && !vercelInitError) {
+    try {
+      vercelApp = createApp(parseEnv(process.env));
+    } catch (err) {
+      vercelInitError =
+        err instanceof Error && err.message.startsWith("Invalid environment:")
+          ? err.message
+          : "Backend initialization failed.";
+      console.error("[vercel-init]", err);
+    }
+  }
+  if (vercelApp) {
+    return vercelApp(req, res);
+  }
+  res.statusCode = 500;
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  res.end(JSON.stringify({ ok: false, error: vercelInitError }));
 }
